@@ -2143,6 +2143,204 @@ var ptx_lunr_docs = [
   "body": "   Recap on polynomial and rational inequalities    Quiz on 4.3 and 4.5 (polynomial division and rational functions)    "
 },
 {
+  "id": "notes-week-12",
+  "level": "1",
+  "url": "notes-week-12.html",
+  "type": "Section",
+  "number": "",
+  "title": "Week 12",
+  "body": " Week 12   This is an outline of the topics we covered in Week 12 of the course, from November 16 to 20.    Monday 11\/16     Understand the graphs and structure of exponential functions.    Understand the graphs and structure of logarithmic functions.    Evaluate simple logarithmic expressions.       Exponential Functions  Another class of functions that has a lot of phyiscal applications are exponential functions.    The exponential function of base a is defined as         Sketch the graphs of and                         What happens if we change the base of the exponential? How does the graph change?             What else can we do with these graphs? Apply our graph transformations!    Sketch each of the following graphs.                                        Sketch the graph of the function .                Compound Interest  One of the first applications of exponential functions is to compound interest. We discussed simple interest earlier when solving linear equations, but that's not normally how banks work.       Assume that you put in an account that pays annual interest, compounded annually. How much money will be in the account after 5 years?      Oftentimes, the bank doesn't only compound interest once per year. It usually happens more often than that. How does that calculation work?     Logarithmic Functions  Exponential functions have a nice property that if you swap and , you still get a graph of a function.  Having a name for this function is super useful, particularly when we want to solve equations involving exponentials.       Graph .                 The logarithmic function of base is defined as        Evaluate each of the following logarithms.                    Evaluate each of the following logarithms.                           We can do the same thing for any other base , as long as and .    Evaluate each of the following logarithms.                             Evaluate each of the following logarithms.                                   Key Properties of Logarithms  Based on our definition of the logarithm, it has a few key properties (and we'll do more of these next class):      Exponential and Logarithmic Equations  Because logarithms and exponentials are very tightly connected, we can always convert an equation of one form into the other.    Convert each equation from exponential to logarithm or vice versa.                                     Convert each equation from exponential to logarithm or vice versa.                                   Common Notations  Because a few types of logarithms are more common than others, we have some simplifying notation that is commonly used:      Wednesday 11\/18     Review definition of logarithms.    Define and use simple properties of logarithms.       Simplifying Logarithms  Last class, we defined logarithms in relation to exponential expressions:  Today, we're going to look at some properties of logarithms and how we can manipulate them.     For the first property, what happens when you multiply two powers of a number together?   Property 1:     Decompose and compute         Combine .      Perform each of the indicated operations.     Decompose .      Combine .       For the next property, we consider what happens when we raise a power to another power:   Property 2:       Simplify each of the following expressions.                           For our last property of today, we consider what happens when we divide powers of a number:   Property 3 :      Apply the property to rewrite each of the following:                      Use previous properties of logarithms to rewrite each of the following:                                   Test 3 Review  Test 3 is happening on Friday, November 20 in class. It covers everything we have discussed in class from October 19 to November 13. The topic coverage is:   Graphs of Quadratic Functions (Section 3.3)    Rational Equations (Section 3.4, Homework 3.4A)    Radical Equations (Section 3.4, Homework 3.4B)    Absolute Value Equations and Inequalities (Section 3.5)    Polynomials and general behavior (Section 4.1)    Polynomial modeling problems (Section 4.1)    Polynomial Long Division and finding factors (Section 4.3)    Rational Functions [Domains and Vertical Asymptotes] (Section 4.5)    Polynomial Inequalities (Section 4.6, Homework 4.6A)    Rational Inequalities (Section 4.6, Homework 4.6B)         Review Problems  Where do we want to start with review problems?     "
+},
+{
+  "id": "notes-week-12-3-2",
+  "level": "2",
+  "url": "notes-week-12.html#notes-week-12-3-2",
+  "type": "Objectives",
+  "number": "",
+  "title": "",
+  "body": "   Understand the graphs and structure of exponential functions.    Understand the graphs and structure of logarithmic functions.    Evaluate simple logarithmic expressions.    "
+},
+{
+  "id": "def-exponential-function",
+  "level": "2",
+  "url": "notes-week-12.html#def-exponential-function",
+  "type": "Definition",
+  "number": "193",
+  "title": "",
+  "body": "  The exponential function of base a is defined as   "
+},
+{
+  "id": "notes-week-12-3-4-1",
+  "level": "2",
+  "url": "notes-week-12.html#notes-week-12-3-4-1",
+  "type": "Example",
+  "number": "194",
+  "title": "",
+  "body": "  Sketch the graphs of and                      "
+},
+{
+  "id": "notes-week-12-3-6-2",
+  "level": "2",
+  "url": "notes-week-12.html#notes-week-12-3-6-2",
+  "type": "Example",
+  "number": "195",
+  "title": "",
+  "body": "  Sketch each of the following graphs.                                   "
+},
+{
+  "id": "notes-week-12-3-7-1",
+  "level": "2",
+  "url": "notes-week-12.html#notes-week-12-3-7-1",
+  "type": "Example",
+  "number": "196",
+  "title": "",
+  "body": "  Sketch the graph of the function .            "
+},
+{
+  "id": "notes-week-12-3-9-1",
+  "level": "2",
+  "url": "notes-week-12.html#notes-week-12-3-9-1",
+  "type": "Example",
+  "number": "197",
+  "title": "",
+  "body": "  Assume that you put in an account that pays annual interest, compounded annually. How much money will be in the account after 5 years?   "
+},
+{
+  "id": "notes-week-12-3-12-1",
+  "level": "2",
+  "url": "notes-week-12.html#notes-week-12-3-12-1",
+  "type": "Example",
+  "number": "198",
+  "title": "",
+  "body": "  Graph .            "
+},
+{
+  "id": "def-logarithmic-functions",
+  "level": "2",
+  "url": "notes-week-12.html#def-logarithmic-functions",
+  "type": "Definition",
+  "number": "199",
+  "title": "",
+  "body": "  The logarithmic function of base is defined as   "
+},
+{
+  "id": "notes-week-12-3-14-1",
+  "level": "2",
+  "url": "notes-week-12.html#notes-week-12-3-14-1",
+  "type": "Example",
+  "number": "200",
+  "title": "",
+  "body": "  Evaluate each of the following logarithms.                 "
+},
+{
+  "id": "notes-week-12-3-14-2",
+  "level": "2",
+  "url": "notes-week-12.html#notes-week-12-3-14-2",
+  "type": "Example",
+  "number": "201",
+  "title": "",
+  "body": "  Evaluate each of the following logarithms.                        "
+},
+{
+  "id": "notes-week-12-3-15-2",
+  "level": "2",
+  "url": "notes-week-12.html#notes-week-12-3-15-2",
+  "type": "Example",
+  "number": "202",
+  "title": "",
+  "body": "  Evaluate each of the following logarithms.                        "
+},
+{
+  "id": "notes-week-12-3-16-1",
+  "level": "2",
+  "url": "notes-week-12.html#notes-week-12-3-16-1",
+  "type": "Example",
+  "number": "203",
+  "title": "",
+  "body": "  Evaluate each of the following logarithms.                               "
+},
+{
+  "id": "notes-week-12-3-18-1-3",
+  "level": "2",
+  "url": "notes-week-12.html#notes-week-12-3-18-1-3",
+  "type": "Example",
+  "number": "204",
+  "title": "",
+  "body": "  Convert each equation from exponential to logarithm or vice versa.                               "
+},
+{
+  "id": "notes-week-12-3-19-1",
+  "level": "2",
+  "url": "notes-week-12.html#notes-week-12-3-19-1",
+  "type": "Example",
+  "number": "205",
+  "title": "",
+  "body": "  Convert each equation from exponential to logarithm or vice versa.                               "
+},
+{
+  "id": "notes-week-12-4-2",
+  "level": "2",
+  "url": "notes-week-12.html#notes-week-12-4-2",
+  "type": "Objectives",
+  "number": "",
+  "title": "",
+  "body": "   Review definition of logarithms.    Define and use simple properties of logarithms.    "
+},
+{
+  "id": "notes-week-12-4-4-3",
+  "level": "2",
+  "url": "notes-week-12.html#notes-week-12-4-4-3",
+  "type": "Example",
+  "number": "206",
+  "title": "",
+  "body": "  Decompose and compute    "
+},
+{
+  "id": "notes-week-12-4-5-1",
+  "level": "2",
+  "url": "notes-week-12.html#notes-week-12-4-5-1",
+  "type": "Example",
+  "number": "207",
+  "title": "",
+  "body": "  Combine .   "
+},
+{
+  "id": "notes-week-12-4-5-2",
+  "level": "2",
+  "url": "notes-week-12.html#notes-week-12-4-5-2",
+  "type": "Example",
+  "number": "208",
+  "title": "",
+  "body": "  Perform each of the indicated operations.     Decompose .      Combine .    "
+},
+{
+  "id": "notes-week-12-4-7-1",
+  "level": "2",
+  "url": "notes-week-12.html#notes-week-12-4-7-1",
+  "type": "Example",
+  "number": "209",
+  "title": "",
+  "body": "  Simplify each of the following expressions.                        "
+},
+{
+  "id": "notes-week-12-4-9-1",
+  "level": "2",
+  "url": "notes-week-12.html#notes-week-12-4-9-1",
+  "type": "Example",
+  "number": "210",
+  "title": "",
+  "body": "  Apply the property to rewrite each of the following:                 "
+},
+{
+  "id": "notes-week-12-4-10-1",
+  "level": "2",
+  "url": "notes-week-12.html#notes-week-12-4-10-1",
+  "type": "Example",
+  "number": "211",
+  "title": "",
+  "body": "  Use previous properties of logarithms to rewrite each of the following:                               "
+},
+{
   "id": "wksht-graphing-equations",
   "level": "1",
   "url": "wksht-graphing-equations.html",
