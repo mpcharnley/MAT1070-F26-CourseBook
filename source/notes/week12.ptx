@@ -442,11 +442,43 @@
 
         </paragraphs>
     </page>
+    
     <page>
+        <paragraphs>
+            <title>Common Notations</title>
+            
+            <p component="b" workspace="3in">
+                Because a few types of logarithms are more common than others, we have some simplifying notation that is commonly used:
+            </p>
+            <p component="a">
+                Because a few types of logarithms are more common than others, we have some simplifying notation that is commonly used: log for base 10, ln for base e.
+            </p>
+
+        </paragraphs>
+    </page>
+</handout>
+
+<handout component="cur">
+    <title>Wednesday 11/18</title>
+    <objectives>
+        <ul>
+            <li>
+                <p>
+                    Review definition of logarithms.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Define and use simple properties of logarithms.
+                </p>
+            </li>
+        </ul>
+    </objectives>
+<page>
         <example workspace="0in">
                 <introduction>
                     <p>
-                        Convert each equation from exponential to logarithm or vice versa.
+                        Convert each equation from exponential to logarithmic or vice versa.
                     </p>
                 </introduction>
                 <task>
@@ -482,37 +514,6 @@
             </example>
     </page>
 
-    <page>
-        <paragraphs>
-            <title>Common Notations</title>
-            
-            <p component="b" workspace="3in">
-                Because a few types of logarithms are more common than others, we have some simplifying notation that is commonly used:
-            </p>
-            <p component="a">
-                Because a few types of logarithms are more common than others, we have some simplifying notation that is commonly used: log for base 10, ln for base e.
-            </p>
-
-        </paragraphs>
-    </page>
-</handout>
-
-<handout component="cur">
-    <title>Wednesday 11/18</title>
-    <objectives>
-        <ul>
-            <li>
-                <p>
-                    Review definition of logarithms.
-                </p>
-            </li>
-            <li>
-                <p>
-                    Define and use simple properties of logarithms.
-                </p>
-            </li>
-        </ul>
-    </objectives>
     <page>
         <paragraphs>
             <title>Simplifying Logarithms</title>
@@ -572,6 +573,8 @@
             </statement>
         
         </example>
+        </page>
+        <page>
         
         <example workspace="0in">
             <introduction>
@@ -587,7 +590,7 @@
                 </statement>
         
             </task>
-            <task>
+            <task workspace="4in">
                 <statement>
                     <p>
                         Combine <m>\displaystyle \log_5(n^2) + \log_5(m^3)</m>.
@@ -721,7 +724,7 @@
                     </p>
                 </statement>
             </task>
-            <task>
+            <task workspace="4in">
                 <statement>
                     <p>
                         <m>\displaystyle \log_4\left(\frac{x+5}{x^2 + 8}\right)</m>
