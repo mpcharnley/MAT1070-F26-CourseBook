@@ -1,0 +1,811 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="notes-week-12" xmlns:xi="http://www.w3.org/2001/XInclude">
+<title>Week 12</title>
+
+<introduction>
+    <p>
+        This is an outline of the topics we covered in Week 12 of the course, from November 16 to 20.
+    </p>
+</introduction>
+
+<handout component="cur">
+    <title>Monday 11/16</title>
+    <objectives>
+        <ul>
+            <li>
+                <p>
+                    Understand the graphs and structure of exponential functions.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Understand the graphs and structure of logarithmic functions.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Evaluate simple logarithmic expressions.
+                </p>
+            </li>
+        </ul>
+    </objectives>
+    <page>
+        <paragraphs>
+            <title>Exponential Functions</title>
+
+    <p>
+        Another class of functions that has a lot of phyiscal applications are exponential functions.
+    </p>
+
+    <definition xml:id="def-exponential-function">
+        <statement>
+          <p component="b" workspace="4in">
+            The <em>exponential function of base a</em> is defined as
+          </p>
+          <p component="a">
+            The <em>exponential function of base a</em> is defined as <m>f(x) = a^x</m> for <m>a \gt 0</m>, <m>a \neq 1</m>. These restrictions on <m>a</m> give us a nice, well-defined, non-constant function for all <m>x</m>.
+          </p>
+        </statement>
+    </definition>
+
+        </paragraphs>
+    </page>
+
+    <page>
+        <example workspace="2in">
+            <statement>
+                <p>
+                    Sketch the graphs of <m>f(x) = 2^x</m> and <m>g(x) = \left(\frac{1}{2}\right)^x.</m>
+                </p>
+                <image width="60%">
+  <prefigure xmlns="https://prefigure.org"
+             label="exp-sketch-two-x-blank">
+    <xi:include href="../../prefigure/blank-axes-6-6.xml" />
+  </prefigure>
+</image>
+<image width="60%">
+  <prefigure xmlns="https://prefigure.org"
+             label="exp-sketch-half-x-blank">
+    <xi:include href="../../prefigure/blank-axes-6-6.xml" />
+  </prefigure>
+</image>
+            </statement>
+        
+        </example>
+        
+    </page>
+
+    <page>
+        <p component="b" workspace="2in">
+            What happens if we change the base of the exponential? How does the graph change?
+        </p>
+        <p component="a">
+            What happens if we change the base of the exponential? How does the graph change? Plot <m>3^x</m> and see that it's steeper. Compare to <m>y=1</m>. Base is farther from 1 means the line is farther from <m>y=1</m>.
+        </p>
+        <image width="60%">
+  <prefigure xmlns="https://prefigure.org"
+             label="exp-sketch-base-compare-blank">
+    <xi:include href="../../prefigure/blank-axes-6-6.xml" />
+  </prefigure>
+</image>
+    </page>
+
+    <page>
+        <p>
+            What else can we do with these graphs? Apply our graph transformations!
+        </p>
+
+        <example workspace="1in">
+            <introduction>
+                <p>
+                    Sketch each of the following graphs.
+                </p>
+            </introduction>
+            <task>
+                <statement>
+                    <p>
+                        <m>\displaystyle f(x) = 3^{x+1}</m>
+                    </p>
+                    <image width="60%">
+  <prefigure xmlns="https://prefigure.org"
+             label="exp-sketch-example-1-blank">
+    <xi:include href="../../prefigure/blank-axes-6-6.xml" />
+  </prefigure>
+</image>
+                </statement>
+        
+            </task>
+            <task>
+                <statement>
+                     <p>
+                        <m>\displaystyle f(x) = 4 - \left(\frac{1}{2}\right)^x</m>
+                    </p>
+                    <image width="60%">
+  <prefigure xmlns="https://prefigure.org"
+             label="exp-sketch-example-2-blank">
+    <xi:include href="../../prefigure/blank-axes-6-6.xml" />
+  </prefigure>
+</image>
+                </statement>
+            </task>
+        
+        </example>
+        
+    </page>
+    <page>
+        <example workspace="2in">
+            <statement>
+                <p>
+                    Sketch the graph of the function <m>f(x) = 2^x - 3</m>.
+                </p>
+                    <image width="60%">
+  <prefigure xmlns="https://prefigure.org"
+             label="exp-sketch-example-3-blank">
+    <xi:include href="../../prefigure/blank-axes-6-6.xml" />
+  </prefigure>
+</image>
+            </statement>
+        
+        </example>
+        
+    </page>
+
+    <page>
+        <paragraphs>
+            <title>Compound Interest</title>
+            
+            <p component="b" workspace="4in">
+                One of the first applications of exponential functions is to compound interest. We discussed simple interest earlier when solving linear equations, but that's not normally how banks work.
+            </p>
+            <p component="a">
+                One of the first applications of exponential functions is to compound interest. We discussed simple interest earlier when solving linear equations, but that's not normally how banks work. With simple interest, you only gain interest on your principal. For compound interest, you also gain interest on the interest. In this way, the interest compounds.
+            </p>
+
+        </paragraphs>
+    </page>
+
+    <page>
+        <example workspace="4in">
+            <statement>
+                <p>
+                    Assume that you put <m>\$1000</m> in an account that pays <m>3\%</m> annual interest, compounded annually. How much money will be in the account after 5 years?
+                </p>
+            </statement>
+        
+        </example>
+        
+    </page>
+
+    <page>
+        <p component="b" workspace="4in">
+            Oftentimes, the bank doesn't only compound interest once per year. It usually happens more often than that. How does that calculation work?
+        </p>
+        <p component="a">
+            Oftentimes, the bank doesn't only compound interest once per year. It usually happens more often than that. How does that calculation work? Cut the rate by a fraction, pay out more times per year. Have people plug things into a calculator. What happens if we do this more and more often? It becomes <m>e^r</m>. This is called compounded continuously.
+        </p>
+    </page>
+
+    <page>
+        <paragraphs>
+            <title>Logarithmic Functions</title>
+            
+        <p component="b" workspace="2in">
+            Exponential functions have a nice property that if you swap <m>x</m> and <m>y</m>, you still get a graph of a function.
+        </p>
+        <p component="a">
+            Exponential functions have a nice property that if you swap <m>x</m> and <m>y</m>, you still get a graph of a function. This is called invertibility, or passing the horizontal line test. 
+        </p>
+
+        <p component="b" workspace="2in">
+            Having a name for this function is super useful, particularly when we want to solve equations involving exponentials.
+        </p>
+        <p component="a">
+            Having a name for this function is super useful, particularly when we want to solve equations involving exponentials. If we ever need to <q>get something out of an exponent</q>, this is the trick that we need to use.
+        </p>
+
+        </paragraphs>
+    </page>
+
+    <page>
+        <example workspace="3in">
+            <statement>
+                <p>
+                    Graph <m>x = 2^y</m>.
+                </p>
+                    <image width="60%">
+  <prefigure xmlns="https://prefigure.org"
+             label="log-sketch-example-1-blank">
+    <xi:include href="../../prefigure/blank-axes-6-6.xml" />
+  </prefigure>
+</image>
+            </statement>
+        
+        </example>
+        
+    </page>
+
+    <page>
+        <definition xml:id="def-logarithmic-functions">
+            <statement>
+                <p component="b" workspace="2in">
+                    The <em>logarithmic function of base <m>2</m></em> is defined as 
+                </p>
+                <p component="a">
+                    The <em>logarithmic function of base <m>2</m></em> is defined as <m>y = \log_2{x} \Leftrightarrow x = 2^y</m>. It is the power to which we raise 2 to get <m>x</m>.
+                </p>
+            </statement>
+        </definition>
+    </page>
+
+    <page>
+        <example workspace="1in">
+            <introduction>
+                <p>
+                    Evaluate each of the following logarithms.
+                </p>
+            </introduction>
+            <task>
+                <statement>
+                    <p>
+                        <m>\displaystyle \log_2(16)</m>
+                    </p>
+                </statement>
+        
+            </task>
+            <task>
+                <statement>
+                    <p>
+                        <m>\displaystyle \log_2\left(\frac{1}{8}\right)</m>
+                    </p>
+                </statement>
+            </task>
+        
+        </example>
+
+        <example workspace="1in">
+            <introduction>
+                <p>
+                    Evaluate each of the following logarithms.
+                </p>
+            </introduction>
+            <task>
+                <statement>
+                    <p>
+                        <m>\displaystyle \log_2(4)</m>
+                    </p>
+                </statement>
+        
+            </task>
+            <task>
+                <statement>
+                    <p>
+                        <m>\displaystyle \log_2\left(\frac{1}{16}\right)</m>
+                    </p>
+                </statement>
+            </task>
+            <task>
+                <statement>
+                    <p>
+                        <m>\displaystyle \log_2\left(1\right)</m>
+                    </p>
+                </statement>
+            </task>
+        
+        </example>
+        
+    </page>
+
+    <page>
+        <p component="b" workspace="2in">
+            We can do the same thing for any other base <m>a</m>, as long as <m>a \gt 0</m> and <m>a \neq 1</m>.
+        </p>
+        <p component="a">
+            We can do the same thing for any other base <m>a</m>, as long as <m>a \gt 0</m> and <m>a \neq 1</m>. Define it the same way.
+        </p>
+ <example workspace="1in">
+            <introduction>
+                <p>
+                    Evaluate each of the following logarithms.
+                </p>
+            </introduction>
+            <task>
+                <statement>
+                    <p>
+                        <m>\displaystyle \log_5(125)</m>
+                    </p>
+                </statement>
+        
+            </task>
+            <task>
+                <statement>
+                    <p>
+                        <m>\displaystyle \log_3\left(9\right)</m>
+                    </p>
+                </statement>
+            </task>
+            <task>
+                <statement>
+                    <p>
+                        <m>\displaystyle \log_4\left(\frac{1}{8}\right)</m>
+                    </p>
+                </statement>
+            </task>
+        
+        </example>
+
+    </page>
+    <page>
+        <example workspace="1in">
+            <introduction>
+                <p>
+                    Evaluate each of the following logarithms.
+                </p>
+            </introduction>
+            <task>
+                <statement>
+                    <p>
+                        <m>\displaystyle \log_2(8)</m>
+                    </p>
+                </statement>
+        
+            </task>
+            <task>
+                <statement>
+                    <p>
+                        <m>\displaystyle \log_3\left(\frac{1}{9}\right)</m>
+                    </p>
+                </statement>
+            </task>
+            <task>
+                <statement>
+                    <p>
+                        <m>\displaystyle \log_7\left(1\right)</m>
+                    </p>
+                </statement>
+            </task>
+             <task>
+                <statement>
+                    <p>
+                        <m>\displaystyle \log_5\left(5\right)</m>
+                    </p>
+                </statement>
+            </task>
+        
+        </example>
+    </page>
+
+    <page>
+        <paragraphs>
+            <title>Key Properties of Logarithms</title>
+            
+        <p component="b" workspace="4in">
+            Based on our definition of the logarithm, it has a few key properties (and we'll do more of these next class):
+        </p>
+        <p component="a">
+            Based on our definition of the logarithm, it has a few key properties (and we'll do more of these next class): 0, 1, n, where defined.
+        </p>
+
+        </paragraphs>
+    </page>
+
+    <page>
+        <paragraphs>
+            <title>Exponential and Logarithmic Equations</title>
+            
+            <p component="b" workspace="1in">
+                Because logarithms and exponentials are very tightly connected, we can always convert an equation of one form into the other.
+            </p>
+            <p component="a">
+                Because logarithms and exponentials are very tightly connected, we can always convert an equation of one form into the other. Write the definition again.
+            </p>
+
+            <example workspace="1in">
+                <introduction>
+                    <p>
+                        Convert each equation from exponential to logarithm or vice versa.
+                    </p>
+                </introduction>
+                <task>
+                    <statement>
+                        <p>
+                            <m>\displaystyle 7 = 2^t</m>
+                        </p>
+                    </statement>
+            
+                </task>
+                <task>
+                    <statement>
+                        <p>
+                            <m>\displaystyle \log_3(81) = 4</m>
+                        </p>
+                    </statement>
+                </task>
+                <task>
+                    <statement>
+                        <p>
+                            <m>\displaystyle \log_5(x) = -2</m>
+                        </p>
+                    </statement>
+                </task>
+                <task>
+                    <statement>
+                        <p>
+                            <m>\displaystyle 3^x = 19</m>
+                        </p>
+                    </statement>
+                </task>
+            
+            </example>
+            
+
+
+        </paragraphs>
+    </page>
+    <page>
+        <example workspace="0in">
+                <introduction>
+                    <p>
+                        Convert each equation from exponential to logarithm or vice versa.
+                    </p>
+                </introduction>
+                <task>
+                    <statement>
+                        <p>
+                            <m>\displaystyle \log_4(x) = 6</m>
+                        </p>
+                    </statement>
+            
+                </task>
+                <task>
+                    <statement>
+                        <p>
+                            <m>\displaystyle 3^y = 17</m>
+                        </p>
+                    </statement>
+                </task>
+                <task>
+                    <statement>
+                        <p>
+                            <m>\displaystyle 2^6 = 64</m>
+                        </p>
+                    </statement>
+                </task>
+                <task>
+                    <statement>
+                        <p>
+                            <m>\displaystyle \log_7(x) = \frac{5}{4}</m>
+                        </p>
+                    </statement>
+                </task>
+            
+            </example>
+    </page>
+
+    <page>
+        <paragraphs>
+            <title>Common Notations</title>
+            
+            <p component="b" workspace="3in">
+                Because a few types of logarithms are more common than others, we have some simplifying notation that is commonly used:
+            </p>
+            <p component="a">
+                Because a few types of logarithms are more common than others, we have some simplifying notation that is commonly used: log for base 10, ln for base e.
+            </p>
+
+        </paragraphs>
+    </page>
+</handout>
+
+<handout component="cur">
+    <title>Wednesday 11/18</title>
+    <objectives>
+        <ul>
+            <li>
+                <p>
+                    Review definition of logarithms.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Define and use simple properties of logarithms.
+                </p>
+            </li>
+        </ul>
+    </objectives>
+    <page>
+        <paragraphs>
+            <title>Simplifying Logarithms</title>
+
+<p component="b" workspace="2in">
+    Last class, we defined logarithms in relation to exponential expressions:
+</p>
+<p component="a">
+    Last class, we defined logarithms in relation to exponential expressions: Write out the connection.
+</p>
+
+<p component="b" workspace="2in">
+    Today, we're going to look at some properties of logarithms and how we can manipulate them.
+</p>
+<p component="a">
+    Today, we're going to look at some properties of logarithms and how we can manipulate them. All of these properties come from the corresponding properties of exponentials/powers.
+</p>
+
+        </paragraphs>
+    </page>
+
+    <page>
+        <p component="b" workspace="2in">
+            For the first property, what happens when you multiply two powers of a number together?
+        </p>
+        <p component="a">
+            For the first property, what happens when you multiply two powers of a number together? Do a few examples, see what when you multiply with the same base, you add the powers. But the logarithm is the power. What does this tell us?
+        </p>
+
+        <p component="b" workspace="1in">
+            <em>Property 1:</em>
+        </p>
+        <p component="a">
+            <em>Property 1:</em> log of a product is the sum of the logs.
+        </p>
+
+        <example workspace="2in">
+            <statement>
+                <p>
+                    Decompose and compute <m>\displaystyle \log_4(8\cdot 32)</m>
+                </p>
+            </statement>
+        
+        </example>
+        
+    </page>
+
+    <page>
+        <example workspace="2in">
+            <statement>
+                <p>
+                    Combine <md>
+                        \ln(25) + \ln\left(\frac{1}{4}\right) + \ln(100)
+                    </md>.
+                    
+                </p>
+            </statement>
+        
+        </example>
+        
+        <example workspace="0in">
+            <introduction>
+                <p>
+                    Perform each of the indicated operations.
+                </p>
+            </introduction>
+            <task>
+                <statement>
+                    <p>
+                        Decompose <m>\displaystyle \log_3(9 \cdot 41)</m>.
+                    </p>
+                </statement>
+        
+            </task>
+            <task>
+                <statement>
+                    <p>
+                        Combine <m>\displaystyle \log_5(n^2) + \log_5(m^3)</m>.
+                    </p>
+                </statement>
+            </task>
+        
+        </example>
+        
+
+    </page>
+
+    <page>
+        <p component="b" workspace="2in">
+            For the next property, we consider what happens when we raise a power to another power:
+        </p>
+        <p component="a">
+            For the next property, we consider what happens when we raise a power to another power: 
+        </p>
+
+        <p component="b" workspace="2in">
+            <em>Property 2:</em> 
+        </p>
+        <p component="a">
+            <em>Property 2:</em>  <m>\log_a(M^p) = p\log_a(M)</m>
+        </p>
+    </page>
+
+    <page>
+        <example workspace="2in">
+            <introduction>
+                <p>
+                    Simplify each of the following expressions.
+                </p>
+            </introduction>
+            <task>
+                <statement>
+                    <p>
+                        <m>\displaystyle \ln\left(x^4\right)</m>
+                    </p>
+                </statement>
+            </task>
+            <task>
+                <statement>
+                    <p>
+                        <m>\displaystyle \log_a\left(\sqrt{19}\right)</m>
+                    </p>
+                </statement>
+            </task>
+            <task>
+                <statement>
+                    <p>
+                        <m>\displaystyle \log_a\left(9^{-2}\right)</m>
+                    </p>
+                </statement>
+        
+            </task>
+        
+        </example>
+        
+    </page>
+    <page>
+        <p component="b" workspace="2in">
+            For our last property of today, we consider what happens when we divide powers of a number:
+        </p>
+        <p component="a">
+            For our last property of today, we consider what happens when we divide powers of a number: 
+        </p>
+
+        <p component="b" workspace="2in">
+            <em>Property 3</em>: 
+        </p>
+        <p component="a">
+            <em>Property 3</em>:  <m>\log(M/N) = \log(M) - \log(N)</m>.
+        </p>
+    </page>
+
+    <page>
+        <example workspace="2in">
+            <introduction>
+                <p>
+                    Apply the property to rewrite each of the following:
+                </p>
+            </introduction>
+            <task>
+                <statement>
+                    <p>
+                        <m>\displaystyle \log_b\left(\frac{x}{17}\right)</m>
+                    </p>
+                </statement>
+        
+            </task>
+            <task>
+                <statement>
+                    <p>
+                        <m>\displaystyle \ln(36) - \ln(15)</m>
+                    </p>
+                </statement>
+            </task>
+        
+        </example>
+        
+    </page>
+
+    <page>
+        <example workspace="0in">
+            <introduction>
+                <p>
+                    Use previous properties of logarithms to rewrite each of the following:
+                </p>
+            </introduction>
+            <task>
+                <statement>
+                    <p>
+                        <m>\displaystyle \ln\left(y^7\right)</m>
+                    </p>
+                </statement>
+        
+            </task>
+            <task>
+                <statement>
+                    <p>
+                        <m>\displaystyle \log_5\left(3^4\right)</m>
+                    </p>
+                </statement>
+            </task>
+            <task>
+                <statement>
+                    <p>
+                        <m>\displaystyle \ln\left(\frac{17}{3x+2}\right)</m>
+                    </p>
+                </statement>
+            </task>
+            <task>
+                <statement>
+                    <p>
+                        <m>\displaystyle \log_4\left(\frac{x+5}{x^2 + 8}\right)</m>
+                    </p>
+                </statement>
+            </task>
+        
+        </example>
+        
+    </page>
+
+    <page>
+        <paragraphs>
+            <title>Test 3 Review</title>
+
+            <p>
+                Test 3 is happening on Friday, November 20 in class. It covers everything we have discussed in class from October 19 to November 13. The topic coverage is:
+                <ul>
+                    <li>
+                        <p>
+                            Graphs of Quadratic Functions (Section 3.3)
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Rational Equations (Section 3.4, Homework 3.4A)
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Radical Equations (Section 3.4, Homework 3.4B)
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Absolute Value Equations and Inequalities (Section 3.5)
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Polynomials and general behavior (Section 4.1)
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Polynomial modeling problems (Section 4.1)
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Polynomial Long Division and finding factors (Section 4.3)
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Rational Functions [Domains and Vertical Asymptotes] (Section 4.5)
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Polynomial Inequalities (Section 4.6, Homework 4.6A)
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Rational Inequalities (Section 4.6, Homework 4.6B)
+                        </p>
+                    </li>
+                </ul>
+            </p>
+            
+        </paragraphs>
+    </page>
+
+    <page>
+        <paragraphs>
+            <title>Review Problems</title>
+            
+            <p>
+                Where do we want to start with review problems?
+            </p>
+        </paragraphs>
+    </page>
+</handout>
+
+
+</section>
