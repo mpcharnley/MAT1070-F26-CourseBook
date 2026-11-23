@@ -2341,6 +2341,78 @@ var ptx_lunr_docs = [
   "body": "  Use previous properties of logarithms to rewrite each of the following:                               "
 },
 {
+  "id": "notes-week-13",
+  "level": "1",
+  "url": "notes-week-13.html",
+  "type": "Section",
+  "number": "",
+  "title": "Week 13",
+  "body": " Week 13   This is an outline of the topics we covered in Week 13 of the course, from November 23 to 27.    Monday 11\/23     Review properties of logarithms.    Apply these properties in a variety of scenarios.       Properties of Logarithms  Last class, we discussed some basic properties of logarithms based on the fact that they are defined in terms of exponential relationships.       Express each of the following as a sum and difference of numbers and simple logarithms: , , and .                                    Express as a single logarithm.        Express as a single logarithm.        Complete each of the following.     Express as a combination of , , and .      Express as a single logarithm.         Given that and , find each of the following, if possible.                                                        Inverse Function Properties  There are a few other properties of logarithms, one that we've discussed previously, that we get because logarithms are directly connected to exponentials.       Simplify each of the following:                                          Change of Base Formula  If you look at most calculators, they only have buttons for and . What can we do for other bases?     "
+},
+{
+  "id": "notes-week-13-3-2",
+  "level": "2",
+  "url": "notes-week-13.html#notes-week-13-3-2",
+  "type": "Objectives",
+  "number": "",
+  "title": "",
+  "body": "   Review properties of logarithms.    Apply these properties in a variety of scenarios.    "
+},
+{
+  "id": "notes-week-13-3-4-1",
+  "level": "2",
+  "url": "notes-week-13.html#notes-week-13-3-4-1",
+  "type": "Example",
+  "number": "212",
+  "title": "",
+  "body": "  Express each of the following as a sum and difference of numbers and simple logarithms: , , and .                               "
+},
+{
+  "id": "notes-week-13-3-5-1",
+  "level": "2",
+  "url": "notes-week-13.html#notes-week-13-3-5-1",
+  "type": "Example",
+  "number": "213",
+  "title": "",
+  "body": "  Express as a single logarithm.   "
+},
+{
+  "id": "notes-week-13-3-6-1",
+  "level": "2",
+  "url": "notes-week-13.html#notes-week-13-3-6-1",
+  "type": "Example",
+  "number": "214",
+  "title": "",
+  "body": "  Express as a single logarithm.   "
+},
+{
+  "id": "notes-week-13-3-7-1",
+  "level": "2",
+  "url": "notes-week-13.html#notes-week-13-3-7-1",
+  "type": "Example",
+  "number": "215",
+  "title": "",
+  "body": "  Complete each of the following.     Express as a combination of , , and .      Express as a single logarithm.    "
+},
+{
+  "id": "notes-week-13-3-8-1",
+  "level": "2",
+  "url": "notes-week-13.html#notes-week-13-3-8-1",
+  "type": "Example",
+  "number": "216",
+  "title": "",
+  "body": "  Given that and , find each of the following, if possible.                                                    "
+},
+{
+  "id": "notes-week-13-3-10-1",
+  "level": "2",
+  "url": "notes-week-13.html#notes-week-13-3-10-1",
+  "type": "Example",
+  "number": "217",
+  "title": "",
+  "body": "  Simplify each of the following:                                      "
+},
+{
   "id": "wksht-graphing-equations",
   "level": "1",
   "url": "wksht-graphing-equations.html",
@@ -2951,6 +3023,69 @@ var ptx_lunr_docs = [
   "number": "6",
   "title": "",
   "body": "  Solve .   "
+},
+{
+  "id": "wksht-props-logs",
+  "level": "1",
+  "url": "wksht-props-logs.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Properties of Logarithms",
+  "body": " Properties of Logarithms     Dates  Assigned Date: November 23, 2026  Due Date: December 2, 2026   Objective  The skill that you will practice in this exercise is evaluating and simplifying logarithmic expressions using the properties of logarithms. The problems here do not require use of a calculator and are typical examples of what will be asked on a future test or quiz.    Criteria for Success  You must submit 1 pdf document through Canvas. Your instructor will be assessing completeness and correctness for each question. This assignment will be worth 20 points.         Find:                           Find:                           Find:                             Given the approximate values and , find:                           Given the approximate values and , find:                           Given the approximate values and , find:                          "
+},
+{
+  "id": "wksht-props-logs-3-1",
+  "level": "2",
+  "url": "wksht-props-logs.html#wksht-props-logs-3-1",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Find:                        "
+},
+{
+  "id": "wksht-props-logs-3-2",
+  "level": "2",
+  "url": "wksht-props-logs.html#wksht-props-logs-3-2",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Find:                        "
+},
+{
+  "id": "wksht-props-logs-3-3",
+  "level": "2",
+  "url": "wksht-props-logs.html#wksht-props-logs-3-3",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Find:                        "
+},
+{
+  "id": "wksht-props-logs-4-1",
+  "level": "2",
+  "url": "wksht-props-logs.html#wksht-props-logs-4-1",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  Given the approximate values and , find:                        "
+},
+{
+  "id": "wksht-props-logs-4-2",
+  "level": "2",
+  "url": "wksht-props-logs.html#wksht-props-logs-4-2",
+  "type": "Worksheet Exercise",
+  "number": "5",
+  "title": "",
+  "body": "  Given the approximate values and , find:                        "
+},
+{
+  "id": "wksht-props-logs-4-3",
+  "level": "2",
+  "url": "wksht-props-logs.html#wksht-props-logs-4-3",
+  "type": "Worksheet Exercise",
+  "number": "6",
+  "title": "",
+  "body": "  Given the approximate values and , find:                        "
 },
 {
   "id": "handouts",
