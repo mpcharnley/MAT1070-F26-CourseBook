@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="notes-week-13" xmlns:xi="http://www.w3.org/2001/XInclude">
+<title>Week 13</title>
+
+<introduction>
+    <p>
+        This is an outline of the topics we covered in Week 13 of the course, from November 23 to 27.
+    </p>
+</introduction>
+
+<handout component="cur">
+    <title>Monday 11/23</title>
+    <objectives>
+        <ul>
+            <li>
+                <p>
+                    Review properties of logarithms.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Apply these properties in a variety of scenarios.
+                </p>
+            </li>
+        </ul>
+    </objectives>
+    <page>
+        <paragraphs>
+            <title>Properties of Logarithms</title>
+
+<p component="b" workspace="4in">
+    Last class, we discussed some basic properties of logarithms based on the fact that they are defined in terms of exponential relationships.
+</p>
+<p component="a">
+    Last class, we discussed some basic properties of logarithms based on the fact that they are defined in terms of exponential relationships. Multiply, power, divide. Also cover common misconceptions. Where the things have to go.
+</p>
+
+        </paragraphs>
+    </page>
+
+    <page>
+        <example workspace="1in">
+            <introduction>
+                <p>
+                    Express each of the following as a sum and difference of numbers and simple logarithms: <m>\log_5(2)</m>, <m>\log_5(3)</m>, and <m>\log_5(7)</m>.
+                </p>
+            </introduction>
+            <task>
+                <statement>
+                    <p>
+                        <m>\displaystyle \log_5(6)</m>
+                    </p>
+                </statement>
+        
+            </task>
+            <task>
+                <statement>
+                    <p>
+                        <m>\displaystyle \log_5\left(\frac{18}{7}\right)</m>
+                    </p>
+                </statement>
+            </task>
+            <task>
+                <statement>
+                    <p>
+                        <m>\displaystyle \log_5\left(\sqrt{35}\right)</m>
+                    </p>
+                </statement>
+            </task>
+            <task>
+                <statement>
+                    <p>
+                        <m>\displaystyle \log_5\left(\frac{5^2 3^4}{2^3 7^6}\right)</m>
+                    </p>
+                </statement>
+            </task>
+           
+        </example>
+        
+    </page>
+    <page>
+        <example workspace="4in">
+            <statement>
+                <p>
+                    Express <md>
+                        3\log_a(x) + \frac{1}{2}\log_a(4) - 4\log_a(z)
+                    </md> as a single logarithm.
+                    
+                </p>
+            </statement>
+        
+        </example>
+        
+    </page>
+
+    <page>
+        <example workspace="4in">
+            <statement>
+                <p>
+                    Express <md>
+                        \ln(2x+1) - \ln(2x^2 + 7x + 3)
+                    </md> as a single logarithm.
+                    
+                </p>
+            </statement>
+        
+        </example>
+        
+    </page>
+    <page>
+        <example workspace="0in">
+            <introduction>
+                <p>
+                    Complete each of the following.
+                </p>
+            </introduction>
+            <task>
+                <statement>
+                    <p>
+                        Express <m>\log_7\left(\frac{12}{35}\right)</m> as a combination of <m>\log_7(2)</m>, <m>\log_7(3)</m>, and <m>\log_7(5)</m>.
+                    </p>
+                </statement>
+        
+            </task>
+            <task workspace="4in">
+                <statement>
+                    <p>
+                        Express <md>\log_3(x^2 + 2x - 8) - 2\log_3(x+4)</md> as a single logarithm.
+                    </p>
+                </statement>
+        
+            </task>
+        
+        </example>
+        
+    </page>
+
+    <page>
+        <example workspace="0.5in">
+            <introduction>
+                <p>
+                    Given that <m>\log_a(2) \approx 0.78</m> and <m>\log_a(3) \approx 1.24</m>, find each of the following, if possible.
+                </p>
+            </introduction>
+            <task>
+                <statement>
+                    <p>
+                        <m>\displaystyle \log_a(24)</m>
+                    </p>
+                </statement>
+        
+            </task>
+            <task>
+                <statement>
+                    <p>
+                        <m>\displaystyle \log_a\left(\frac{2}{9}\right)</m>
+                    </p>
+                </statement>
+        
+            </task>
+            <task>
+                <statement>
+                    <p>
+                        <m>\displaystyle \log_a(10)</m>
+                    </p>
+                </statement>
+        
+            </task>
+            <task>
+                <statement>
+                    <p>
+                        <m>\displaystyle \log_a\left(\frac{1}{16}\right)</m>
+                    </p>
+                </statement>
+        
+            </task>
+            <task>
+                <statement>
+                    <p>
+                        <m>\displaystyle \log_a\left(\frac{3}{2}\right)</m>
+                    </p>
+                </statement>
+        
+            </task>
+            <task>
+                <statement>
+                    <p>
+                        <m>\displaystyle \frac{\log_a(3)}{\log_a(2)}</m>
+                    </p>
+                </statement>
+        
+            </task>
+            <task>
+                <statement>
+                    <p>
+                        <m>\displaystyle \log_a(81)</m>
+                    </p>
+                </statement>
+        
+            </task>
+        
+        </example>
+        
+    </page>
+
+    <page>
+        <paragraphs>
+            <title>Inverse Function Properties</title>
+            
+            <p component="b" workspace="4in">
+                There are a few other properties of logarithms, one that we've discussed previously, that we get because logarithms are directly connected to exponentials.
+            </p>
+            <p component="a">
+                There are a few other properties of logarithms, one that we've discussed previously, that we get because logarithms are directly connected to exponentials. Discuss the two inverse based properties and why they make sense.
+            </p>
+        </paragraphs>
+    </page>
+    <page>
+        <example workspace="0.2in">
+            <introduction>
+                <p>
+                    Simplify each of the following:
+                </p>
+            </introduction>
+            <task>
+                <statement>
+                    <p>
+                        <m>\displaystyle \log_a\left(a^7\right)</m>
+                    </p>
+                </statement>
+        
+            </task>
+            <task>
+                <statement>
+                    <p>
+                        <m>\displaystyle \ln\left(e^{-2t}\right)</m>
+                    </p>
+                </statement>
+        
+            </task>
+            <task>
+                <statement>
+                    <p>
+                        <m>\displaystyle \log\left(10^{4x}\right)</m>
+                    </p>
+                </statement>
+        
+            </task>
+            <task>
+                <statement>
+                    <p>
+                        <m>\displaystyle 7^{\log_7(x^2)} </m>
+                    </p>
+                </statement>
+        
+            </task>
+            <task>
+                <statement>
+                    <p>
+                        <m>\displaystyle e^{\ln(3t)}</m>
+                    </p>
+                </statement>
+        
+            </task>
+        
+        </example>
+        
+    </page>
+
+    <page>
+        <paragraphs>
+            <title>Change of Base Formula</title>
+            
+            <p component="b" workspace="4in">
+                If you look at most calculators, they only have buttons for <m>\log_10</m> and <m>\ln</m>. What can we do for other bases?
+            </p>
+            <p component="a">
+                If you look at most calculators, they only have buttons for <m>\log_10</m> and <m>\ln</m>. What can we do for other bases? It turns out there's a nice formula that allows us to change the base of a logarithm. Give formula. Show examples using calculators.
+            </p>
+        </paragraphs>
+    </page>
+
+</handout>
+
+
+
+
+</section>
