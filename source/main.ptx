@@ -29,6 +29,7 @@
       <xi:include href="./notes/week11.ptx"/>
       <xi:include href="./notes/week12.ptx"/>
       <xi:include href="./notes/week13.ptx"/>
+      <xi:include href="./notes/week14.ptx"/>
       <!-- etc. -->
 
     </chapter>
@@ -50,6 +51,7 @@
       <xi:include href="./activities/11-polynomial-rational-domain.ptx"/>
       <xi:include href="./activities/12-sign-charts.ptx"/>
       <xi:include href="./activities/13-properties-logs.ptx"/>
+      <xi:include href="./activities/14-solve.ptx"/>
 
       <!-- Add more xi:include files here to include them in the main course -->
     </chapter>

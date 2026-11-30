@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="notes-week-14" xmlns:xi="http://www.w3.org/2001/XInclude">
+<title>Week 14</title>
+
+<introduction>
+    <p>
+        This is an outline of the topics we covered in Week 14 of the semester, from November 30 to December 4.
+    </p>
+</introduction>
+
+<handout component="cur">
+    <title>Monday 11/30</title>
+    <objectives>
+        <ul>
+            <li>
+                <p>
+                    Solve equations involving logarithms.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Apply properties of logarithms to simplify equations.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Compare solution methods for a variety of equation types.
+                </p>
+            </li>
+        </ul>
+    </objectives>
+    <page>
+        <paragraphs>
+            <title>Solving Logarithmic Equations</title>
+
+<p component="b" workspace="4in">
+    In this section, we are solving equations that involve logarithms. How did we solve equations with <q>weird</q> components in the past?
+</p>
+<p component="a">
+    In this section, we are solving equations that involve logarithms. How did we solve equations with <q>weird</q> components in the past? Isolate the weird part, get rid of the weird part, then solve the equation. We want to do the same thing here.
+</p>
+
+        </paragraphs>
+    </page>
+
+    <page>
+        <p component="b" workspace="4in">
+            So, what does this mean for logarithmic equations? How do we <q>get rid</q> of a logarithm?
+        </p>
+        <p component="a">
+            So, what does this mean for logarithmic equations? How do we <q>get rid</q> of a logarithm? We need to convert it into an exponential equation. 
+        </p>
+    </page>
+
+    <page>
+        <example workspace="4in">
+            <statement>
+                <p>
+                    Solve the equation <md>
+                        \log_2(x-1) = -3
+                    </md>.
+                    
+                </p>
+            </statement>
+        
+        </example>
+        
+    </page>
+
+    <page>
+        <example workspace="4in">
+            <statement>
+                <p>
+                    Solve the equation <md>
+                        \log_{15}(x+2) + \log_{15}(x+4) = 1
+                    </md>.
+                    
+                </p>
+            </statement>
+        
+        </example>
+        
+    </page>
+
+    <page>
+        <example workspace="4in">
+            <statement>
+                <p>
+                    Solve the equation 
+                    <md>
+                        \log_2(x+5) + \log_2(x-1) = 4
+                    </md>.
+                    
+                </p>
+            </statement>
+        
+        </example>
+        
+    </page>
+
+    <page>
+        <example workspace="4in">
+            <statement>
+                <p>
+                    Solve the equation
+                    <md>
+                        \log_5(3x-2) - \log_5(x+1) = 1
+                    </md>.
+                    
+                </p>
+            </statement>
+        
+        </example>
+        
+    </page>
+
+    <page>
+        <example workspace="4in">
+            <statement>
+                <p>
+                    Solve the equation
+                    <md>
+                        \ln(4x+28) - \ln(x+2) = \ln(x+5)
+                    </md>.
+                    
+                </p>
+            </statement>
+        
+        </example>
+        
+    </page>
+
+    <page>
+        <example workspace="0in">
+            <introduction>
+                <p>
+                    Solve each of the following equations.
+                </p>
+            </introduction>
+            <task>
+                <statement>
+                    <p>
+                        <md>
+                            \log_6(x-1) + \log_6(x+4) = 2
+                        </md>.
+                        
+                    </p>
+                </statement>
+        
+            </task>
+            <task workspace="4in">
+                <statement>
+                    <p>
+                        <md>
+                            \ln(x+5) + \ln(x-2) = 2\ln(x+4)
+                        </md>.
+                        
+                    </p>
+                </statement>
+            </task>
+        
+        </example>
+        
+    </page>
+</handout>
+
+
+</section>
