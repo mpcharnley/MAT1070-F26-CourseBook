@@ -2413,6 +2413,78 @@ var ptx_lunr_docs = [
   "body": "  Simplify each of the following:                                      "
 },
 {
+  "id": "notes-week-14",
+  "level": "1",
+  "url": "notes-week-14.html",
+  "type": "Section",
+  "number": "",
+  "title": "Week 14",
+  "body": " Week 14   This is an outline of the topics we covered in Week 14 of the semester, from November 30 to December 4.    Monday 11\/30     Solve equations involving logarithms.    Apply properties of logarithms to simplify equations.    Compare solution methods for a variety of equation types.       Solving Logarithmic Equations  In this section, we are solving equations that involve logarithms. How did we solve equations with weird components in the past?     So, what does this mean for logarithmic equations? How do we get rid of a logarithm?      Solve the equation .        Solve the equation .        Solve the equation .        Solve the equation .        Solve the equation .        Solve each of the following equations.      .       .       "
+},
+{
+  "id": "notes-week-14-3-2",
+  "level": "2",
+  "url": "notes-week-14.html#notes-week-14-3-2",
+  "type": "Objectives",
+  "number": "",
+  "title": "",
+  "body": "   Solve equations involving logarithms.    Apply properties of logarithms to simplify equations.    Compare solution methods for a variety of equation types.    "
+},
+{
+  "id": "notes-week-14-3-5-1",
+  "level": "2",
+  "url": "notes-week-14.html#notes-week-14-3-5-1",
+  "type": "Example",
+  "number": "218",
+  "title": "",
+  "body": "  Solve the equation .   "
+},
+{
+  "id": "notes-week-14-3-6-1",
+  "level": "2",
+  "url": "notes-week-14.html#notes-week-14-3-6-1",
+  "type": "Example",
+  "number": "219",
+  "title": "",
+  "body": "  Solve the equation .   "
+},
+{
+  "id": "notes-week-14-3-7-1",
+  "level": "2",
+  "url": "notes-week-14.html#notes-week-14-3-7-1",
+  "type": "Example",
+  "number": "220",
+  "title": "",
+  "body": "  Solve the equation .   "
+},
+{
+  "id": "notes-week-14-3-8-1",
+  "level": "2",
+  "url": "notes-week-14.html#notes-week-14-3-8-1",
+  "type": "Example",
+  "number": "221",
+  "title": "",
+  "body": "  Solve the equation .   "
+},
+{
+  "id": "notes-week-14-3-9-1",
+  "level": "2",
+  "url": "notes-week-14.html#notes-week-14-3-9-1",
+  "type": "Example",
+  "number": "222",
+  "title": "",
+  "body": "  Solve the equation .   "
+},
+{
+  "id": "notes-week-14-3-10-1",
+  "level": "2",
+  "url": "notes-week-14.html#notes-week-14-3-10-1",
+  "type": "Example",
+  "number": "223",
+  "title": "",
+  "body": "  Solve each of the following equations.      .       .    "
+},
+{
   "id": "wksht-graphing-equations",
   "level": "1",
   "url": "wksht-graphing-equations.html",
@@ -3086,6 +3158,42 @@ var ptx_lunr_docs = [
   "number": "6",
   "title": "",
   "body": "  Given the approximate values and , find:                        "
+},
+{
+  "id": "wksht-solve",
+  "level": "1",
+  "url": "wksht-solve.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Solve!",
+  "body": " Solve!     Dates  Assigned Date: November 30, 2026  Due Date: December 4, 2026   Objective  In this activity, completed in class on November 30, we explored solving a variety of different types of equations and the different methods needed to approach them.        In-Class Work  These problems were completed during the in-class activity.    For each of the following equations, do the following:   Identify the type of equation or inequality.    Explain why it is that type.    Outline the general strategy for solving the given equation\/inequality, making sure to state all relevant information (i.e., is a check required?).        Solve .      Solve .      Solve .       For each of the following equations, do the following:   Identify the type of equation or inequality.    Explain why it is that type.    Outline the general strategy for solving the given equation\/inequality, making sure to state all relevant information (i.e., is a check required?).        Solve .      Solve .      Solve .       Hand-in Exercises  The following problems will need to be written up carefully and turned in to the assignment on Canvas by the due date at the top of the first page.    For each of the following equations, do the following:   Identify the type of equation or inequality.    Explain why it is that type.    Outline the general strategy for solving the given equation\/inequality, making sure to state all relevant information (i.e., is a check required?).    Solve the problem.        Solve       Solve       Solve        "
+},
+{
+  "id": "wksht-solve-3-1-3",
+  "level": "2",
+  "url": "wksht-solve.html#wksht-solve-3-1-3",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  For each of the following equations, do the following:   Identify the type of equation or inequality.    Explain why it is that type.    Outline the general strategy for solving the given equation\/inequality, making sure to state all relevant information (i.e., is a check required?).        Solve .      Solve .      Solve .    "
+},
+{
+  "id": "wksht-solve-3-1-4",
+  "level": "2",
+  "url": "wksht-solve.html#wksht-solve-3-1-4",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  For each of the following equations, do the following:   Identify the type of equation or inequality.    Explain why it is that type.    Outline the general strategy for solving the given equation\/inequality, making sure to state all relevant information (i.e., is a check required?).        Solve .      Solve .      Solve .    "
+},
+{
+  "id": "wksht-solve-3-2-3",
+  "level": "2",
+  "url": "wksht-solve.html#wksht-solve-3-2-3",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  For each of the following equations, do the following:   Identify the type of equation or inequality.    Explain why it is that type.    Outline the general strategy for solving the given equation\/inequality, making sure to state all relevant information (i.e., is a check required?).    Solve the problem.        Solve       Solve       Solve     "
 },
 {
   "id": "handouts",
