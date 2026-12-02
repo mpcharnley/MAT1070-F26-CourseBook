@@ -165,5 +165,395 @@
     </page>
 </handout>
 
+<handout component="cur">
+    <title>Wednesday 12/2</title>
+    <objectives>
+        <ul>
+            <li>
+                <p>
+                    Solve systems of linear equations and understand the types of solution that can arise.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Solve application problems using systems of linear equations.
+                </p>
+            </li>
+        </ul>
+    </objectives>
+    <page>
+        <paragraphs>
+            <title>Systems of Linear Equations</title>
+
+<p>
+    In this section, we'll look at solving systems of linear equations. Let's look at a problem to motivate what we're trying to do here.
+</p>
+
+<example workspace="4in">
+    <statement>
+        <p>
+            A football team scored only touchdowns (worth 7 points each) and field goals (worth 3 points each). They scored 6 times for a total of 34 points. How many touchdowns and field goals were scored?
+        </p>
+    </statement>
+
+</example>
+
+
+        </paragraphs>
+    </page>
+
+    <page>
+        <p component="b" workspace="4in">
+            This is a common theme that we want to properly set up and solve.
+        </p>
+        <p component="a">
+            This is a common theme that we want to properly set up and solve. Define a system of equations, then a system of two linear equations. 
+        </p>
+
+
+    </page>
+
+    <page>
+        <p component="b" workspace="2in">
+            What does it mean to <q>solve</q> this sort of object?
+        </p>
+        <p component="a">
+            What does it mean to <q>solve</q> this sort of object? Find all points that solve all of the equations simultaneously.
+        </p>
+
+        <example workspace="3in">
+            <statement>
+                <p>
+                    Verify that <m>(1,2)</m> is a solution of the system given below but <m>(2,3)</m> is not.
+                    <md>
+                        <mrow> y - x \amp = 1 </mrow>
+                        <mrow> x+2y \amp = 5 </mrow>
+                    </md>.
+                    
+                </p>
+            </statement>
+        
+        </example>
+        
+    </page>
+
+    <page>
+        <paragraphs>
+            <title>Methods of Solving Systems of Linear Equations</title>
+            
+            <p component="b" workspace="4in">
+                There are two main categories of methods that we can use to solve these equations: 
+            </p>
+            <p component="a">
+                There are two main categories of methods that we can use to solve these equations:  Graphical and Algebraic, algebraic falls into two categories. Graphical can give us a better idea of what to expect from the solutions, but algebraic are often easier to use.
+            </p>
+        </paragraphs>
+    </page>
+
+    <page>
+        <paragraphs>
+            <title>Graphical Methods</title>
+
+            <p component="b" workspace="4in">
+                We know how to graph and analyze linear equations, so what does that mean for a system?
+            </p>
+            <p component="a">
+                We know how to graph and analyze linear equations, so what does that mean for a system? The graph of a linear equation is a straight line. If we want a point that satifies both equations, it needs to be on both lines. So, we want the intersection of the two lines.
+            </p>
+            
+        </paragraphs>
+    </page>
+
+    <page>
+        <example workspace="4in">
+            <statement>
+                <p>
+                    Use the graphical method to solve the system<md>
+                        <mrow> y - x \amp = 1 </mrow>
+                        <mrow> x+2y \amp = 5 </mrow>
+                    </md>.
+                </p>
+                <image width="60%">
+  <prefigure xmlns="https://prefigure.org"
+             label="system-graphical-initial-solve">
+    <xi:include href="../../prefigure/blank-axes-6-6.xml" />
+  </prefigure>
+</image>
+            </statement>
+        
+        </example>
+        
+    </page>
+
+    <page>
+        <p component="b" workspace="4in">
+            When we draw out these equations, there are three different types of scenarios that can result.
+        </p>
+        <p component="a">
+            When we draw out these equations, there are three different types of scenarios that can result. One point, no points, infinite solutions. Consistent = has a solution. Dependent = lines overlap.
+        </p>
+    </page>
+
+    <page>
+        <paragraphs>
+            <title>Algebraic Methods</title>
+            
+<p component="b" workspace="4in">
+    Sometimes, graphical methods aren't the easiest to use.
+</p>
+<p component="a">
+    Sometimes, graphical methods aren't the easiest to use. Sometimes the lines aren't easy to draw, like the <m>7t+3f = 34</m> from earlier, and it may be hard to get a precise value. In this case, algebraic methods are more common and useful. There are two methods here, substitution and elimination.
+</p>
+
+        </paragraphs>
+    </page>
+
+    <page>
+        <paragraphs>
+            <title>Substitution Method</title>
+            <p component="b" workspace="2in">
+                The idea of the substitution method is that we will rearrange one of the equations to isolate a variable, then plug that result into the second equation.
+            </p>
+            <p component="a">
+                The idea of the substitution method is that we will rearrange one of the equations to isolate a variable, then plug that result into the second equation. Solve that equation, then plug back in to get the first variable. 
+            </p>
+
+
+<example workspace="3in">
+    <statement>
+        <p>
+            Use the substitution method to solve the system<md>
+                        <mrow> y - x \amp = 1 </mrow>
+                        <mrow> x+2y \amp = 5 </mrow>
+                    </md>.
+        </p>
+    </statement>
+
+</example>
+
+
+        </paragraphs>
+    </page>
+
+    <page>
+        <example workspace="4in">
+            <statement>
+                <p>
+                    Solve the system
+                    <md>
+                        <mrow> t+f \amp  = 6</mrow>
+                        <mrow> 7t+3f \amp  = 34</mrow>
+                    </md>.
+                    
+                </p>
+            </statement>
+        
+        </example>
+        
+    </page>
+
+    <page>
+        <example workspace="4in">
+            <statement>
+                <p>
+                    Solve the system
+                    <md>
+                        <mrow> x + 3y \amp  = 1</mrow>
+                        <mrow> 3x + 2y \amp  = 10</mrow>
+                    </md>
+                    
+                </p>
+            </statement>
+        
+        </example>
+        
+    </page>
+
+    <page>
+        <paragraphs>
+            <title>Elimination Method</title>
+
+            <p component="b" workspace="2in">
+                The idea behind the elimination method is that we will add or subtract the equations in order to get rid of one of the variables. 
+            </p>
+            <p component="a">
+                The idea behind the elimination method is that we will add or subtract the equations in order to get rid of one of the variables.  Once down to one variable, solve then plug back in. 
+            </p>
+            <example workspace="3in">
+    <statement>
+        <p>
+            Use the elimination method to solve the system<md>
+                        <mrow> y - x \amp = 1 </mrow>
+                        <mrow> x+2y \amp = 5 </mrow>
+                    </md>.
+        </p>
+    </statement>
+
+</example>
+
+
+        </paragraphs>
+    </page>
+
+    <page>
+        <p component="b" workspace="2in">
+            If we can't directly add two equations together to cancel out a variable, we can scale equations by multiplying the entire equation by a number to make it work.
+        </p>
+        <p component="a">
+            If we can't directly add two equations together to cancel out a variable, we can scale equations by multiplying the entire equation by a number to make it work. 
+        </p>
+        <example workspace="4in">
+            <statement>
+                <p>
+                    Solve the system
+                    <md>
+                        <mrow> t+f \amp  = 6</mrow>
+                        <mrow> 7t+3f \amp  = 34</mrow>
+                    </md>.
+                    
+                </p>
+            </statement>
+        
+        </example>
+        
+    </page>
+
+    <page>
+        <example workspace="4in">
+            <statement>
+                <p>
+                    Use the elimination method to solve the system
+                    <md>
+                        <mrow> 2x - 3y \amp = -11</mrow>
+                        <mrow> 3x + 6y \amp  = 15</mrow>
+                    </md>.
+                    
+                </p>
+            </statement>
+        
+        </example>
+        
+    </page>
+
+    <page>
+        <example workspace="0in">
+            <introduction>
+                <p>
+                    Solve each of the following systems or determine that there is no solution. Use any method you prefer.
+                </p>
+            </introduction>
+            <task>
+                <statement>
+                    <p>
+                        <md>
+                            <mrow> x - 2y \amp = 3 </mrow>
+                            <mrow> 6y- 3x \amp = 1 </mrow>
+                        </md>
+                        
+                    </p>
+                </statement>
+            </task>
+            <task>
+                <statement>
+                    <p>
+                        <md>
+                            <mrow> 5x + 2y \amp = 2 </mrow>
+                            <mrow> x - y \amp = 6 </mrow>
+                        </md>
+                        
+                    </p>
+                </statement>
+            </task>
+            <task>
+                <statement>
+                    <p>
+                        <md>
+                            <mrow> 2x + 3y \amp = 5 </mrow>
+                            <mrow> 4x + 6y \amp = 10 </mrow>
+                        </md>
+                        
+                    </p>
+                </statement>
+            </task>
+        
+        </example>
+        
+    </page>
+
+    <page>
+        <paragraphs>
+            <title>Applications of Systems</title>
+            
+            <p component="b" workspace="4in">
+                How do you know when using a system is the right approach to solving a problem?
+            </p>
+            <p component="a">
+                How do you know when using a system is the right approach to solving a problem? Solve for two different things, want two different variables, it will probably be easiest to write out a system. If you end up with two linear equations, then the methods we just discussed will work.
+            </p>
+        </paragraphs>
+    </page>
+
+    <page>
+        <example workspace="4in">
+            <statement>
+                <p>
+                    At a bake sale, brownies and cookies are being sold. The brownies sell for $1.50 each and the cookies sell for $2.00 each. At the end of the day 31 treats were sold and the total proceeds was $56. How many of each treat were sold?
+                </p>
+            </statement>
+        
+        </example>
+        
+    </page>
+
+    <page>
+        <example workspace="4in">
+            <statement>
+                <p>
+                    You have invested $1,000 split between two different accounts. One of these accounts made 3% simple interest and the other made 4% simple interest. At the end of the year, you earned a total of $38 in interest. How much money did you have in each account?
+                </p>
+            </statement>
+        
+        </example>
+        
+    </page>
+
+    <page>
+        <example workspace="4in">
+            <statement>
+                <p>
+                    A rectangular garden has area <quantity><mag>36</mag><unit base="foot" exp="2"/></quantity> and perimeter <quantity><mag>26</mag><unit base="foot"/></quantity>. Determine the length and width of the garden.
+                </p>
+            </statement>
+        
+        </example>
+        
+    </page>
+
+    <page>
+        <example workspace="4in">
+            <statement>
+                <p>
+                    During a workout, you spend part of the time walking at a speed of <quantity><mag>2</mag><unit base="mile"/><per base="hour"/></quantity> and running at a speed of <quantity><mag>6</mag><unit base="mile"/><per base="hour"/></quantity>. Over your <quantity><mag>30</mag><unit base="minute"/></quantity> workout, you cover a distance of <quantity><mag>2.5</mag><unit base="mile"/></quantity>. How much time did you spend walking? 
+                </p>
+            </statement>
+        
+        </example>
+        
+    </page>
+
+    <page>
+        <example workspace="4in">
+            <statement>
+                <p>
+                    A riverboat covers a <quantity><mag>48</mag><unit base="mile"/></quantity> trip upstream in <quantity><mag>4</mag><unit base="hour"/></quantity> and the same <quantity><mag>48</mag><unit base="mile"/></quantity> trip downstream in <quantity><mag>3</mag><unit base="hour"/></quantity>. Determine the normal speed of the boat and speed of the current in the river.
+                </p>
+            </statement>
+        
+        </example>
+        
+    </page>
+
+</handout>
+
 
 </section>
