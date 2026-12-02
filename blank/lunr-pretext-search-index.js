@@ -2419,7 +2419,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "",
   "title": "Week 14",
-  "body": " Week 14   This is an outline of the topics we covered in Week 14 of the semester, from November 30 to December 4.    Monday 11\/30     Solve equations involving logarithms.    Apply properties of logarithms to simplify equations.    Compare solution methods for a variety of equation types.       Solving Logarithmic Equations  In this section, we are solving equations that involve logarithms. How did we solve equations with weird components in the past?     So, what does this mean for logarithmic equations? How do we get rid of a logarithm?      Solve the equation .        Solve the equation .        Solve the equation .        Solve the equation .        Solve the equation .        Solve each of the following equations.      .       .       "
+  "body": " Week 14   This is an outline of the topics we covered in Week 14 of the semester, from November 30 to December 4.    Monday 11\/30     Solve equations involving logarithms.    Apply properties of logarithms to simplify equations.    Compare solution methods for a variety of equation types.       Solving Logarithmic Equations  In this section, we are solving equations that involve logarithms. How did we solve equations with weird components in the past?     So, what does this mean for logarithmic equations? How do we get rid of a logarithm?      Solve the equation .        Solve the equation .        Solve the equation .        Solve the equation .        Solve the equation .        Solve each of the following equations.      .       .        Wednesday 12\/2     Solve systems of linear equations and understand the types of solution that can arise.    Solve application problems using systems of linear equations.       Systems of Linear Equations  In this section, we'll look at solving systems of linear equations. Let's look at a problem to motivate what we're trying to do here.    A football team scored only touchdowns (worth 7 points each) and field goals (worth 3 points each). They scored 6 times for a total of 34 points. How many touchdowns and field goals were scored?       This is a common theme that we want to properly set up and solve.    What does it mean to solve this sort of object?    Verify that is a solution of the system given below but is not. .       Methods of Solving Systems of Linear Equations  There are two main categories of methods that we can use to solve these equations:      Graphical Methods  We know how to graph and analyze linear equations, so what does that mean for a system?       Use the graphical method to solve the system .               When we draw out these equations, there are three different types of scenarios that can result.     Algebraic Methods  Sometimes, graphical methods aren't the easiest to use.      Substitution Method  The idea of the substitution method is that we will rearrange one of the equations to isolate a variable, then plug that result into the second equation.    Use the substitution method to solve the system .         Solve the system .        Solve the system        Elimination Method  The idea behind the elimination method is that we will add or subtract the equations in order to get rid of one of the variables.    Use the elimination method to solve the system .       If we can't directly add two equations together to cancel out a variable, we can scale equations by multiplying the entire equation by a number to make it work.    Solve the system .        Use the elimination method to solve the system .        Solve each of the following systems or determine that there is no solution. Use any method you prefer.                            Applications of Systems  How do you know when using a system is the right approach to solving a problem?       At a bake sale, brownies and cookies are being sold. The brownies sell for $1.50 each and the cookies sell for $2.00 each. At the end of the day 31 treats were sold and the total proceeds was $56. How many of each treat were sold?        You have invested $1,000 split between two different accounts. One of these accounts made 3% simple interest and the other made 4% simple interest. At the end of the year, you earned a total of $38 in interest. How much money did you have in each account?        A rectangular garden has area 36 and perimeter 26 . Determine the length and width of the garden.        During a workout, you spend part of the time walking at a speed of 2 and running at a speed of 6 . Over your 30 workout, you cover a distance of 2.5 . How much time did you spend walking?        A riverboat covers a 48 trip upstream in 4 and the same 48 trip downstream in 3 . Determine the normal speed of the boat and speed of the current in the river.      "
 },
 {
   "id": "notes-week-14-3-2",
@@ -2483,6 +2483,150 @@ var ptx_lunr_docs = [
   "number": "223",
   "title": "",
   "body": "  Solve each of the following equations.      .       .    "
+},
+{
+  "id": "notes-week-14-4-2",
+  "level": "2",
+  "url": "notes-week-14.html#notes-week-14-4-2",
+  "type": "Objectives",
+  "number": "",
+  "title": "",
+  "body": "   Solve systems of linear equations and understand the types of solution that can arise.    Solve application problems using systems of linear equations.    "
+},
+{
+  "id": "notes-week-14-4-3-1-3",
+  "level": "2",
+  "url": "notes-week-14.html#notes-week-14-4-3-1-3",
+  "type": "Example",
+  "number": "224",
+  "title": "",
+  "body": "  A football team scored only touchdowns (worth 7 points each) and field goals (worth 3 points each). They scored 6 times for a total of 34 points. How many touchdowns and field goals were scored?   "
+},
+{
+  "id": "notes-week-14-4-5-2",
+  "level": "2",
+  "url": "notes-week-14.html#notes-week-14-4-5-2",
+  "type": "Example",
+  "number": "225",
+  "title": "",
+  "body": "  Verify that is a solution of the system given below but is not. .   "
+},
+{
+  "id": "notes-week-14-4-8-1",
+  "level": "2",
+  "url": "notes-week-14.html#notes-week-14-4-8-1",
+  "type": "Example",
+  "number": "226",
+  "title": "",
+  "body": "  Use the graphical method to solve the system .            "
+},
+{
+  "id": "notes-week-14-4-11-1-3",
+  "level": "2",
+  "url": "notes-week-14.html#notes-week-14-4-11-1-3",
+  "type": "Example",
+  "number": "227",
+  "title": "",
+  "body": "  Use the substitution method to solve the system .   "
+},
+{
+  "id": "notes-week-14-4-12-1",
+  "level": "2",
+  "url": "notes-week-14.html#notes-week-14-4-12-1",
+  "type": "Example",
+  "number": "228",
+  "title": "",
+  "body": "  Solve the system .   "
+},
+{
+  "id": "notes-week-14-4-13-1",
+  "level": "2",
+  "url": "notes-week-14.html#notes-week-14-4-13-1",
+  "type": "Example",
+  "number": "229",
+  "title": "",
+  "body": "  Solve the system    "
+},
+{
+  "id": "notes-week-14-4-14-1-3",
+  "level": "2",
+  "url": "notes-week-14.html#notes-week-14-4-14-1-3",
+  "type": "Example",
+  "number": "230",
+  "title": "",
+  "body": "  Use the elimination method to solve the system .   "
+},
+{
+  "id": "notes-week-14-4-15-2",
+  "level": "2",
+  "url": "notes-week-14.html#notes-week-14-4-15-2",
+  "type": "Example",
+  "number": "231",
+  "title": "",
+  "body": "  Solve the system .   "
+},
+{
+  "id": "notes-week-14-4-16-1",
+  "level": "2",
+  "url": "notes-week-14.html#notes-week-14-4-16-1",
+  "type": "Example",
+  "number": "232",
+  "title": "",
+  "body": "  Use the elimination method to solve the system .   "
+},
+{
+  "id": "notes-week-14-4-17-1",
+  "level": "2",
+  "url": "notes-week-14.html#notes-week-14-4-17-1",
+  "type": "Example",
+  "number": "233",
+  "title": "",
+  "body": "  Solve each of the following systems or determine that there is no solution. Use any method you prefer.                        "
+},
+{
+  "id": "notes-week-14-4-19-1",
+  "level": "2",
+  "url": "notes-week-14.html#notes-week-14-4-19-1",
+  "type": "Example",
+  "number": "234",
+  "title": "",
+  "body": "  At a bake sale, brownies and cookies are being sold. The brownies sell for $1.50 each and the cookies sell for $2.00 each. At the end of the day 31 treats were sold and the total proceeds was $56. How many of each treat were sold?   "
+},
+{
+  "id": "notes-week-14-4-20-1",
+  "level": "2",
+  "url": "notes-week-14.html#notes-week-14-4-20-1",
+  "type": "Example",
+  "number": "235",
+  "title": "",
+  "body": "  You have invested $1,000 split between two different accounts. One of these accounts made 3% simple interest and the other made 4% simple interest. At the end of the year, you earned a total of $38 in interest. How much money did you have in each account?   "
+},
+{
+  "id": "notes-week-14-4-21-1",
+  "level": "2",
+  "url": "notes-week-14.html#notes-week-14-4-21-1",
+  "type": "Example",
+  "number": "236",
+  "title": "",
+  "body": "  A rectangular garden has area 36 and perimeter 26 . Determine the length and width of the garden.   "
+},
+{
+  "id": "notes-week-14-4-22-1",
+  "level": "2",
+  "url": "notes-week-14.html#notes-week-14-4-22-1",
+  "type": "Example",
+  "number": "237",
+  "title": "",
+  "body": "  During a workout, you spend part of the time walking at a speed of 2 and running at a speed of 6 . Over your 30 workout, you cover a distance of 2.5 . How much time did you spend walking?   "
+},
+{
+  "id": "notes-week-14-4-23-1",
+  "level": "2",
+  "url": "notes-week-14.html#notes-week-14-4-23-1",
+  "type": "Example",
+  "number": "238",
+  "title": "",
+  "body": "  A riverboat covers a 48 trip upstream in 4 and the same 48 trip downstream in 3 . Determine the normal speed of the boat and speed of the current in the river.   "
 },
 {
   "id": "wksht-graphing-equations",
