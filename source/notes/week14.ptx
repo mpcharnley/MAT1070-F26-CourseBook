@@ -436,51 +436,6 @@
     </page>
 
     <page>
-        <example workspace="0in">
-            <introduction>
-                <p>
-                    Solve each of the following systems or determine that there is no solution. Use any method you prefer.
-                </p>
-            </introduction>
-            <task>
-                <statement>
-                    <p>
-                        <md>
-                            <mrow> x - 2y \amp = 3 </mrow>
-                            <mrow> 6y- 3x \amp = 1 </mrow>
-                        </md>
-                        
-                    </p>
-                </statement>
-            </task>
-            <task>
-                <statement>
-                    <p>
-                        <md>
-                            <mrow> 5x + 2y \amp = 2 </mrow>
-                            <mrow> x - y \amp = 6 </mrow>
-                        </md>
-                        
-                    </p>
-                </statement>
-            </task>
-            <task>
-                <statement>
-                    <p>
-                        <md>
-                            <mrow> 2x + 3y \amp = 5 </mrow>
-                            <mrow> 4x + 6y \amp = 10 </mrow>
-                        </md>
-                        
-                    </p>
-                </statement>
-            </task>
-        
-        </example>
-        
-    </page>
-
-    <page>
         <paragraphs>
             <title>Applications of Systems</title>
             
@@ -529,7 +484,73 @@
         
     </page>
 
+    
+</handout>
+
+<handout component="cur">
+    <title>Friday 12/4</title>
+    <objectives>
+        <ul>
+            <li>
+                <p>
+                    Solve more application problems involving linear systems.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Quiz on exponentials and logarithms.
+                </p>
+            </li>
+        </ul>
+    </objectives>
     <page>
+        <paragraphs>
+            <title>Examples of Linear Systems</title>
+<example workspace="0in">
+            <introduction>
+                <p>
+                    Solve each of the following systems or determine that there is no solution. Use any method you prefer.
+                </p>
+            </introduction>
+            <task>
+                <statement>
+                    <p>
+                        <md>
+                            <mrow> x - 2y \amp = 3 </mrow>
+                            <mrow> 6y- 3x \amp = 1 </mrow>
+                        </md>
+                        
+                    </p>
+                </statement>
+            </task>
+            <task>
+                <statement>
+                    <p>
+                        <md>
+                            <mrow> 5x + 2y \amp = 2 </mrow>
+                            <mrow> x - y \amp = 6 </mrow>
+                        </md>
+                        
+                    </p>
+                </statement>
+            </task>
+            <task>
+                <statement>
+                    <p>
+                        <md>
+                            <mrow> 2x + 3y \amp = 5 </mrow>
+                            <mrow> 4x + 6y \amp = 10 </mrow>
+                        </md>
+                        
+                    </p>
+                </statement>
+            </task>
+        
+        </example>
+        </paragraphs>
+    </page>
+
+<page>
         <example workspace="4in">
             <statement>
                 <p>
