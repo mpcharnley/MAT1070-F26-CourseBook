@@ -30,6 +30,7 @@
       <xi:include href="./notes/week12.ptx"/>
       <xi:include href="./notes/week13.ptx"/>
       <xi:include href="./notes/week14.ptx"/>
+      <xi:include href="./notes/week15.ptx"/>
       <!-- etc. -->
 
     </chapter>
@@ -52,6 +53,7 @@
       <xi:include href="./activities/12-sign-charts.ptx"/>
       <xi:include href="./activities/13-properties-logs.ptx"/>
       <xi:include href="./activities/14-solve.ptx"/>
+      <xi:include href="./activities/15-conic-sections.ptx"/>
 
       <!-- Add more xi:include files here to include them in the main course -->
     </chapter>

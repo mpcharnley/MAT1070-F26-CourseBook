@@ -1,0 +1,413 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="notes-week-15" xmlns:xi="http://www.w3.org/2001/XInclude">
+<title>Week 15</title>
+
+<introduction>
+    <p>
+        This is an outline of the topics we covered in Week 15 of the course, from December 7 to December 11.
+    </p>
+</introduction>
+
+<handout component="cur">
+    <title>Monday 12/7</title>
+    <objectives>
+        <ul>
+            <li>
+                <p>
+                    Identify different conic sections from their equations.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Sketch graphs of conic sections from the equation.
+                </p>
+            </li>
+        </ul>
+    </objectives>
+    <page>
+        <paragraphs>
+            <title>Conic Sections</title>
+
+        <p component="b" workspace="4in">
+            In this last chapter of the course, we will deal with conic sections. We'll see why they are called that at the end of today, but for now, our main goal is to understand their equations and geometric properties.
+        </p>
+        <p component="a">
+            In this last chapter of the course, we will deal with conic sections. We'll see why they are called that at the end of today, but for now, our main goal is to understand their equations and geometric properties. These will be equations of a specific type whose graphs do not correspond to graphs of functions (will fail vertical line test). However, these shapes have many important physical applications, so it's good to get familiar with them.
+        </p>
+
+        </paragraphs>
+    </page>
+
+    <page>
+        <p component="b" workspace="4in">
+            The general equation of a conic section is <md>
+                Ax^2 + Bxy + Cy^2 + Dx + Ey + F = 0
+            </md>
+            where the capital letters are all constants.
+        </p>
+        <p component="a">
+            The general equation of a conic section is <md>
+                Ax^2 + Bxy + Cy^2 + Dx + Ey + F = 0
+            </md>
+            where the capital letters are all constants. The different values of these constants will give different shapes of graphs. Of these letters, <m>B</m> generally handles rotating the graphs, so we're going to assume that <m>B = 0</m> for today. If <m>B = 0</m> and one of <m>A</m> or <m>C</m> is zero, then we get a parabola (<m>C = 0</m> will give us a graph we know.) Therefore, we will assume that both <m>A</m> and <m>C</m> are not zero.
+        </p>
+    </page>
+
+    <page>
+        <paragraphs>
+            <title>Circles</title>
+
+            <p component="b" workspace="2in">
+                The first conic section that you've probably heard of before is a circle. What is the geometric interpretation of a circle?
+            </p>
+            <p component="a">
+                The first conic section that you've probably heard of before is a circle. What is the geometric interpretation of a circle? All points that are a distance <m>r</m> from a center point <m>(h,k)</m>. 
+            </p>
+
+            <p component="b" workspace="2in">
+                What does that give us for the equation of a circle?
+            </p>
+            <p component="a">
+                What does that give us for the equation of a circle? Distance formula, then square it. Need to put the equation in this form to identify <m>h,\ k,\ r</m>.
+            </p>
+            
+        </paragraphs>
+    </page>
+
+    <page>
+        <p>
+            The key point for circles in the general form equation is that <m>A = C</m>.
+        </p>
+        <example workspace="4in">
+            <statement>
+                <p>
+                    Determine the center and radius for the circle defined by the equation
+                    <md>
+                        x^2 + y^2 - 6x + 4y - 3 = 0
+                    </md>.
+                    
+                </p>
+            </statement>
+        
+        </example>
+        
+    </page>
+
+    <page>
+        <paragraphs>
+            <title>Ellipses</title>
+            
+            <p component="b" workspace="4in">
+                The next conic section we want to address is an ellipse. This is somewhat related to a circle.
+            </p>
+            <p component="a">
+                The next conic section we want to address is an ellipse. This is somewhat related to a circle. Instead of having one point at the center, you have two foci (focus) and the sum of the distances to each focus must be the same. It isn't necessarily easy to derive an equation directly from this. In terms of the general equation, the main thing we need is that <m>A</m> and <m>C</m> are the same sign with <m>A \neq C</m>.
+            </p>
+        </paragraphs>
+    </page>
+
+    <page>
+        <p component="b" workspace="4in">
+            First, we will consider ellipses that are centered at the origin (and then we'll shift it later). What is the <q>standard form</q> equation for an ellipse?
+        </p>
+        <p component="a">
+            First, we will consider ellipses that are centered at the origin (and then we'll shift it later). What is the <q>standard form</q> equation for an ellipse? Write out the form. What do we learn from this? What points are on the ellipse? Major and minor axes. Vertices. Foci. 
+        </p>
+    </page>
+
+    <page>
+    <example workspace="4in">
+        <statement>
+            <p>
+                An ellipse has vertices as <m>(0,4)</m> and <m>(0,-4)</m>, and foci at <m>(0,-3)</m> and <m>(0,3)</m>. Determine the equation for this ellipse.
+            </p>
+        </statement>
+    </example>
+    
+    </page>
+
+    <page>
+        <example workspace="4in">
+            <statement>
+                <p>
+                    Sketch the ellipse given by the equation 
+                    <md>
+                        3x^2 + 12y^2 = 48
+                    </md>.
+                    
+                </p>
+                
+            </statement>
+        
+        </example>
+        <image width="50%">
+  <prefigure xmlns="https://prefigure.org"
+             label="conics-ellipse-sketch-one">
+    <xi:include href="../../prefigure/blank-axes-6-6.xml" />
+  </prefigure>
+</image>
+        
+    </page>
+
+    <page>
+        <paragraphs>
+            <title>Off-Center Ellipses</title>
+            
+            <p component="b" workspace="4in">
+                How do we move the ellipse off-center? We do something very similar to circles.
+            </p>
+            <p component="a">
+                How do we move the ellipse off-center? We do something very similar to circles. Put in the <m>-h</m> and <m>-k</m> to get the new center. See how this changes everything.
+            </p>
+        </paragraphs>
+    </page>
+
+    <page>
+        <p>
+            How do we get an equation into this form? Just like for circles, we need to complete the square.
+        </p>
+
+        <example workspace="4in">
+            <statement>
+                <p>
+                    Sketch the ellipse given by 
+                    <md>
+                        9x^2 + y^2 + 72x - 4y +67 = 0
+                    </md>.
+                    
+                </p>
+                
+            </statement>
+        
+        </example>
+        <image width="30%">
+  <prefigure xmlns="https://prefigure.org"
+             label="conics-ellipse-sketch-two">
+    <diagram xmlns="https://prefigure.org" dimensions="(400,600)" margins="5">
+  <coordinates bbox="[-10,-10,6,14]">
+    <grid-axes xlabel="x" ylabel="y"/>
+  </coordinates>
+</diagram>
+  </prefigure>
+</image>
+    </page>
+
+    <page>
+        <example workspace="4in">
+            <statement>
+                <p>
+                    Sketch the ellipse given by 
+                    <md>
+                        4x^2 + 9y^2 - 8x + 36y + 4 = 0
+                    </md>.
+                    
+                </p>
+                
+            </statement>
+        
+        </example>
+        <image width="50%">
+  <prefigure xmlns="https://prefigure.org"
+             label="conics-ellipse-sketch-three">
+    <diagram xmlns="https://prefigure.org" dimensions="(300,300)" margins="5">
+  <coordinates bbox="[-6,-6,6,6]">
+    <grid-axes xlabel="x" ylabel="y"/>
+  </coordinates>
+</diagram>
+  </prefigure>
+</image>
+    </page>
+
+    <page>
+        <paragraphs>
+            <title>Hyperbolas</title>
+        
+        <p component="b" workspace="4in">
+            Hyperbolas are the last conic section that we want to consider. These answer the question, what happens if <m>A</m> and <m>C</m> have opposite signs.
+        </p>
+        <p component="a">
+            Hyperbolas are the last conic section that we want to consider. These answer the question, what happens if <m>A</m> and <m>C</m> have opposite signs. These are geometrically defined by the difference of the distances being the same. General sketch. These have two orientations where the difference is more impactful. Two directions based on the <q>transverse axis</q>, the line that cuts through the branches, the center, and the foci.
+        </p>
+
+        </paragraphs>
+    </page>
+
+    <page>
+        <p component="b" workspace="4in">
+            What do we get for the equation of a hyperbola centered at the origin?
+        </p>
+        <p component="a">
+            What do we get for the equation of a hyperbola centered at the origin? Two versions, one for horizontal and one for vertical. Emphasize which points are on the curve and which points are not for knowing the direction. Transverse axis, foci length.
+        </p>
+    </page>
+
+    <page>
+        <p component="b" workspace="4in">
+            There's one more other weird thing going on with the graph of hyperbolas, and that's that they have asymptotes (since they aren't closed shapes).
+        </p>
+        <p component="a">
+            There's one more other weird thing going on with the graph of hyperbolas, and that's that they have asymptotes (since they aren't closed shapes). The equations are <m>y = \pm \frac{b}{a} x</m>. Easiest way is to draw the box and the asymptotes go through the corners of the box.
+        </p>
+    </page>
+
+    <page>
+    <example workspace="4in">
+        <statement>
+            <p>
+                A hyperbola has vertices as <m>(3, 0)</m> and <m>(-3,0)</m>, and foci at <m>(5,0)</m> and <m>(-5,0)</m>. Determine the equation for this hyperbola and sketch the graph.
+            </p>
+        </statement>
+    </example>
+    <image width="50%">
+  <prefigure xmlns="https://prefigure.org"
+             label="conics-ellipse-sketch-four">
+    <diagram xmlns="https://prefigure.org" dimensions="(300,300)" margins="5">
+  <coordinates bbox="[-10,-10,10,10]">
+    <grid-axes xlabel="x" ylabel="y"/>
+  </coordinates>
+</diagram>
+  </prefigure>
+</image>
+    
+    </page>
+
+<page>
+        <example workspace="4in">
+            <statement>
+                <p>
+                    Sketch the hyperbola given by the equation 
+                    <md>
+                        8y^2 - 2x^2 = 32
+                    </md>.
+                    
+                </p>
+                
+            </statement>
+        
+        </example>
+        <image width="50%">
+  <prefigure xmlns="https://prefigure.org"
+             label="conics-ellipse-sketch-five">
+    <xi:include href="../../prefigure/blank-axes-6-6.xml" />
+  </prefigure>
+</image>
+        
+    </page>
+
+
+    <page>
+        <paragraphs>
+            <title>Off-Center Hyperbolas</title>
+            
+        <p component="b" workspace="4in">
+            We can also move hyperbolas off-center. We get the same type of result.
+        </p>
+        <p component="a">
+            We can also move hyperbolas off-center. We get the same type of result. Write out all of the new equations. Everything shifts.
+        </p>
+
+        </paragraphs>
+    </page>
+
+<page>
+    <p>
+            How do we get an equation into this form? Completing the square yet again. Be careful with the minus signs!
+        </p>
+        <example workspace="4in">
+            <statement>
+                <p>
+                    Sketch the hyperbola given by the equation 
+                    <md>
+                        x^2 - 4y^2 - 6x - 8y - 11 = 0
+                    </md>.
+                    
+                </p>
+            </statement>
+        
+        </example>
+        <image width="50%">
+  <prefigure xmlns="https://prefigure.org"
+             label="conics-ellipse-sketch-six">
+    <diagram xmlns="https://prefigure.org" dimensions="(300,300)" margins="5">
+  <coordinates bbox="[-10,-10,10,10]">
+    <grid-axes xlabel="x" ylabel="y"/>
+  </coordinates>
+</diagram>
+  </prefigure>
+</image>
+        
+    </page>
+
+    <page>
+        <example workspace="4in">
+            <statement>
+                <p>
+                    Sketch the hyperbola given by the equation 
+                    <md>
+                        9y^2 - 4x^2 + 36y + 24x - 36 = 0
+                    </md>.
+                    
+                </p>
+                    
+            </statement>
+        
+        </example>
+        <image width="50%">
+  <prefigure xmlns="https://prefigure.org"
+             label="conics-ellipse-sketch-seven">
+    <diagram xmlns="https://prefigure.org" dimensions="(300,300)" margins="5">
+  <coordinates bbox="[-10,-10,10,10]">
+    <grid-axes xlabel="x" ylabel="y"/>
+  </coordinates>
+</diagram>
+  </prefigure>
+</image>
+        
+    </page>
+
+    <page>
+        <example workspace="0in">
+            <introduction>
+                <p>
+                    For each of the following conic sections, determine the type of conic section and all of the relevant information that would help you draw the graph.
+                </p>
+            </introduction>
+            <task>
+                <statement>
+                    <p>
+                        <m>4x^2 + y^2 + 16x - 10y - 8 = 0</m>
+                    </p>
+                </statement>
+        
+            </task>
+            <task>
+                <statement>
+                    <p>
+                        <m>x^2 - y^2 + 6x + 4y - 4 = 0</m>
+                    </p>
+                </statement>
+            </task>
+        
+        </example>
+        
+    </page>
+
+    <page>
+        <paragraphs>
+            <title>General Conditions for Types of Conic Sections</title>
+            
+            <p component="b" workspace="4in">
+                If <m>B = 0</m>, we've seen how to get the different types of conic sections. What if <m>B \neq 0</m>? (This won't be tested here in any way, but I think it's good to know).
+            </p>
+            <p component="a">
+                If <m>B = 0</m>, we've seen how to get the different types of conic sections. What if <m>B \neq 0</m>? (This won't be tested here in any way, but I think it's good to know). Write out the formulas we already know. Then add in the <m>B</m>. It's all based on <m>B^2 - 4AC</m>, just like the quadratic formula. 
+            </p>
+        </paragraphs>
+    </page>
+
+
+</handout>
+
+
+</section>
