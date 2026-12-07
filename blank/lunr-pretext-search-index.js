@@ -2638,6 +2638,114 @@ var ptx_lunr_docs = [
   "body": "  A riverboat covers a 48 trip upstream in 4 and the same 48 trip downstream in 3 . Determine the normal speed of the boat and speed of the current in the river.   "
 },
 {
+  "id": "notes-week-15",
+  "level": "1",
+  "url": "notes-week-15.html",
+  "type": "Section",
+  "number": "",
+  "title": "Week 15",
+  "body": " Week 15   This is an outline of the topics we covered in Week 15 of the course, from December 7 to December 11.    Monday 12\/7     Identify different conic sections from their equations.    Sketch graphs of conic sections from the equation.       Conic Sections  In this last chapter of the course, we will deal with conic sections. We'll see why they are called that at the end of today, but for now, our main goal is to understand their equations and geometric properties.     The general equation of a conic section is where the capital letters are all constants.     Circles  The first conic section that you've probably heard of before is a circle. What is the geometric interpretation of a circle?  What does that give us for the equation of a circle?     The key point for circles in the general form equation is that .    Determine the center and radius for the circle defined by the equation .       Ellipses  The next conic section we want to address is an ellipse. This is somewhat related to a circle.     First, we will consider ellipses that are centered at the origin (and then we'll shift it later). What is the standard form equation for an ellipse?      An ellipse has vertices as and , and foci at and . Determine the equation for this ellipse.        Sketch the ellipse given by the equation .                Off-Center Ellipses  How do we move the ellipse off-center? We do something very similar to circles.     How do we get an equation into this form? Just like for circles, we need to complete the square.    Sketch the ellipse given by .                 Sketch the ellipse given by .                Hyperbolas  Hyperbolas are the last conic section that we want to consider. These answer the question, what happens if and have opposite signs.     What do we get for the equation of a hyperbola centered at the origin?    There's one more other weird thing going on with the graph of hyperbolas, and that's that they have asymptotes (since they aren't closed shapes).      A hyperbola has vertices as and , and foci at and . Determine the equation for this hyperbola and sketch the graph.                 Sketch the hyperbola given by the equation .                Off-Center Hyperbolas  We can also move hyperbolas off-center. We get the same type of result.     How do we get an equation into this form? Completing the square yet again. Be careful with the minus signs!    Sketch the hyperbola given by the equation .                 Sketch the hyperbola given by the equation .                 For each of the following conic sections, determine the type of conic section and all of the relevant information that would help you draw the graph.                     General Conditions for Types of Conic Sections  If , we've seen how to get the different types of conic sections. What if ? (This won't be tested here in any way, but I think it's good to know).     "
+},
+{
+  "id": "notes-week-15-3-2",
+  "level": "2",
+  "url": "notes-week-15.html#notes-week-15-3-2",
+  "type": "Objectives",
+  "number": "",
+  "title": "",
+  "body": "   Identify different conic sections from their equations.    Sketch graphs of conic sections from the equation.    "
+},
+{
+  "id": "notes-week-15-3-6-2",
+  "level": "2",
+  "url": "notes-week-15.html#notes-week-15-3-6-2",
+  "type": "Example",
+  "number": "239",
+  "title": "",
+  "body": "  Determine the center and radius for the circle defined by the equation .   "
+},
+{
+  "id": "notes-week-15-3-9-1",
+  "level": "2",
+  "url": "notes-week-15.html#notes-week-15-3-9-1",
+  "type": "Example",
+  "number": "240",
+  "title": "",
+  "body": "  An ellipse has vertices as and , and foci at and . Determine the equation for this ellipse.   "
+},
+{
+  "id": "notes-week-15-3-10-1",
+  "level": "2",
+  "url": "notes-week-15.html#notes-week-15-3-10-1",
+  "type": "Example",
+  "number": "241",
+  "title": "",
+  "body": "  Sketch the ellipse given by the equation .   "
+},
+{
+  "id": "notes-week-15-3-12-2",
+  "level": "2",
+  "url": "notes-week-15.html#notes-week-15-3-12-2",
+  "type": "Example",
+  "number": "242",
+  "title": "",
+  "body": "  Sketch the ellipse given by .   "
+},
+{
+  "id": "notes-week-15-3-13-1",
+  "level": "2",
+  "url": "notes-week-15.html#notes-week-15-3-13-1",
+  "type": "Example",
+  "number": "243",
+  "title": "",
+  "body": "  Sketch the ellipse given by .   "
+},
+{
+  "id": "notes-week-15-3-17-1",
+  "level": "2",
+  "url": "notes-week-15.html#notes-week-15-3-17-1",
+  "type": "Example",
+  "number": "244",
+  "title": "",
+  "body": "  A hyperbola has vertices as and , and foci at and . Determine the equation for this hyperbola and sketch the graph.   "
+},
+{
+  "id": "notes-week-15-3-18-1",
+  "level": "2",
+  "url": "notes-week-15.html#notes-week-15-3-18-1",
+  "type": "Example",
+  "number": "245",
+  "title": "",
+  "body": "  Sketch the hyperbola given by the equation .   "
+},
+{
+  "id": "notes-week-15-3-20-2",
+  "level": "2",
+  "url": "notes-week-15.html#notes-week-15-3-20-2",
+  "type": "Example",
+  "number": "246",
+  "title": "",
+  "body": "  Sketch the hyperbola given by the equation .   "
+},
+{
+  "id": "notes-week-15-3-21-1",
+  "level": "2",
+  "url": "notes-week-15.html#notes-week-15-3-21-1",
+  "type": "Example",
+  "number": "247",
+  "title": "",
+  "body": "  Sketch the hyperbola given by the equation .   "
+},
+{
+  "id": "notes-week-15-3-22-1",
+  "level": "2",
+  "url": "notes-week-15.html#notes-week-15-3-22-1",
+  "type": "Example",
+  "number": "248",
+  "title": "",
+  "body": "  For each of the following conic sections, determine the type of conic section and all of the relevant information that would help you draw the graph.                 "
+},
+{
   "id": "wksht-graphing-equations",
   "level": "1",
   "url": "wksht-graphing-equations.html",
@@ -3347,6 +3455,60 @@ var ptx_lunr_docs = [
   "number": "3",
   "title": "",
   "body": "  For each of the following equations, do the following:   Identify the type of equation or inequality.    Explain why it is that type.    Outline the general strategy for solving the given equation\/inequality, making sure to state all relevant information (i.e., is a check required?).    Solve the problem.        Solve       Solve       Solve     "
+},
+{
+  "id": "wksht-conic-sections",
+  "level": "1",
+  "url": "wksht-conic-sections.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Conic Sections",
+  "body": " Conic Sections     Dates  Assigned Date: December 9, 2026  Due Date: December 14, 2026   Objective  The skill that you will practice in this exercise is identifying and sketching conic sections. The problems here are typical examples of what you can expect to see on Test 4 and the final exam.    Criteria for Success  You must submit 1 pdf document through Canvas. Your instructor will be assessing completeness and correctness for each question. This assignment will be worth 20 points.        Activity  For each problem:   Identify the conic section. Explain in a full sentence what helped you identify the correct conic section.    Write the standard form and explain the values that will help you sketch the conic section. (center, vertices, radius, as applicable)    Sketch the graph of the conic section.                                          "
+},
+{
+  "id": "wksht-conic-sections-3-2",
+  "level": "2",
+  "url": "wksht-conic-sections.html#wksht-conic-sections-3-2",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "      "
+},
+{
+  "id": "wksht-conic-sections-3-3",
+  "level": "2",
+  "url": "wksht-conic-sections.html#wksht-conic-sections-3-3",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "      "
+},
+{
+  "id": "wksht-conic-sections-3-4",
+  "level": "2",
+  "url": "wksht-conic-sections.html#wksht-conic-sections-3-4",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "      "
+},
+{
+  "id": "wksht-conic-sections-3-5",
+  "level": "2",
+  "url": "wksht-conic-sections.html#wksht-conic-sections-3-5",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "      "
+},
+{
+  "id": "wksht-conic-sections-3-6",
+  "level": "2",
+  "url": "wksht-conic-sections.html#wksht-conic-sections-3-6",
+  "type": "Worksheet Exercise",
+  "number": "5",
+  "title": "",
+  "body": "      "
 },
 {
   "id": "handouts",
