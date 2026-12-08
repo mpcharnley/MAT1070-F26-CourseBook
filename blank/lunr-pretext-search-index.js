@@ -2644,7 +2644,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "",
   "title": "Week 15",
-  "body": " Week 15   This is an outline of the topics we covered in Week 15 of the course, from December 7 to December 11.    Monday 12\/7     Identify different conic sections from their equations.    Sketch graphs of conic sections from the equation.       Conic Sections  In this last chapter of the course, we will deal with conic sections. We'll see why they are called that at the end of today, but for now, our main goal is to understand their equations and geometric properties.     The general equation of a conic section is where the capital letters are all constants.     Circles  The first conic section that you've probably heard of before is a circle. What is the geometric interpretation of a circle?  What does that give us for the equation of a circle?     The key point for circles in the general form equation is that .    Determine the center and radius for the circle defined by the equation .       Ellipses  The next conic section we want to address is an ellipse. This is somewhat related to a circle.     First, we will consider ellipses that are centered at the origin (and then we'll shift it later). What is the standard form equation for an ellipse?      An ellipse has vertices as and , and foci at and . Determine the equation for this ellipse.        Sketch the ellipse given by the equation .                Off-Center Ellipses  How do we move the ellipse off-center? We do something very similar to circles.     How do we get an equation into this form? Just like for circles, we need to complete the square.    Sketch the ellipse given by .                 Sketch the ellipse given by .                Hyperbolas  Hyperbolas are the last conic section that we want to consider. These answer the question, what happens if and have opposite signs.     What do we get for the equation of a hyperbola centered at the origin?    There's one more other weird thing going on with the graph of hyperbolas, and that's that they have asymptotes (since they aren't closed shapes).      A hyperbola has vertices as and , and foci at and . Determine the equation for this hyperbola and sketch the graph.                 Sketch the hyperbola given by the equation .                Off-Center Hyperbolas  We can also move hyperbolas off-center. We get the same type of result.     How do we get an equation into this form? Completing the square yet again. Be careful with the minus signs!    Sketch the hyperbola given by the equation .                 Sketch the hyperbola given by the equation .                 For each of the following conic sections, determine the type of conic section and all of the relevant information that would help you draw the graph.                     General Conditions for Types of Conic Sections  If , we've seen how to get the different types of conic sections. What if ? (This won't be tested here in any way, but I think it's good to know).     "
+  "body": " Week 15   This is an outline of the topics we covered in Week 15 of the course, from December 7 to December 11.    Monday 12\/7     Identify different conic sections from their equations.    Sketch graphs of conic sections from the equation.       Conic Sections  In this last chapter of the course, we will deal with conic sections. We'll see why they are called that at the end of today, but for now, our main goal is to understand their equations and geometric properties.     The general equation of a conic section is where the capital letters are all constants.     Circles  The first conic section that you've probably heard of before is a circle. What is the geometric interpretation of a circle?  What does that give us for the equation of a circle?     The key point for circles in the general form equation is that .    Determine the center and radius for the circle defined by the equation .       Ellipses  The next conic section we want to address is an ellipse. This is somewhat related to a circle.     First, we will consider ellipses that are centered at the origin (and then we'll shift it later). What is the standard form equation for an ellipse?      An ellipse has vertices as and , and foci at and . Determine the equation for this ellipse.        Sketch the ellipse given by the equation .                Off-Center Ellipses  How do we move the ellipse off-center? We do something very similar to circles.     How do we get an equation into this form? Just like for circles, we need to complete the square.    Sketch the ellipse given by .                 Sketch the ellipse given by .                Hyperbolas  Hyperbolas are the last conic section that we want to consider. These answer the question, what happens if and have opposite signs.     What do we get for the equation of a hyperbola centered at the origin?    There's one more other weird thing going on with the graph of hyperbolas, and that's that they have asymptotes (since they aren't closed shapes).      A hyperbola has vertices as and , and foci at and . Determine the equation for this hyperbola and sketch the graph.                General Conditions for Types of Conic Sections  If , we've seen how to get the different types of conic sections. What if ? (This won't be tested here in any way, but I think it's good to know).      Wednesday 12\/9     Activity on Conic Sections    Review for Test 4       Review of Last Class  Last class, we began our discussion of conic sections. What did we cover?       Sketch the hyperbola given by the equation .                Off-Center Hyperbolas  We can also move hyperbolas off-center. We get the same type of result.     How do we get an equation into this form? Completing the square yet again. Be careful with the minus signs!    Sketch the hyperbola given by the equation .                 Sketch the hyperbola given by the equation .                 For each of the following conic sections, determine the type of conic section and all of the relevant information that would help you draw the graph.                    Begin the worksheet on Conic Sections     Test 4 Review  Test 4 is happening on Friday, December 11 in class. It covers everything we have discussed in class from November 16 to December 9. The topic coverage is:   Exponential Functions and Graphs (Section 5.2)    Logarithmic Functions (Section 5.3)    Properties of Logarithmic Functions (Section 5.4)    Solving Logarithmic Equations (Section 5.5)    Systems of Equations (Section 6.1)    Applications of Systems of Equations (Section 6.1)    Conic Sections: Ellipses (Section 7.2)    Conic Sections: Hyperbolas (Section 7.3)    Three problems from Exam 3 material, you choose 2 to complete.         Review Problems  Where do we want to start with review problems?     "
 },
 {
   "id": "notes-week-15-3-2",
@@ -2710,40 +2710,58 @@ var ptx_lunr_docs = [
   "body": "  A hyperbola has vertices as and , and foci at and . Determine the equation for this hyperbola and sketch the graph.   "
 },
 {
-  "id": "notes-week-15-3-18-1",
+  "id": "notes-week-15-4-2",
   "level": "2",
-  "url": "notes-week-15.html#notes-week-15-3-18-1",
+  "url": "notes-week-15.html#notes-week-15-4-2",
+  "type": "Objectives",
+  "number": "",
+  "title": "",
+  "body": "   Activity on Conic Sections    Review for Test 4    "
+},
+{
+  "id": "notes-week-15-4-4-1",
+  "level": "2",
+  "url": "notes-week-15.html#notes-week-15-4-4-1",
   "type": "Example",
   "number": "245",
   "title": "",
   "body": "  Sketch the hyperbola given by the equation .   "
 },
 {
-  "id": "notes-week-15-3-20-2",
+  "id": "notes-week-15-4-6-2",
   "level": "2",
-  "url": "notes-week-15.html#notes-week-15-3-20-2",
+  "url": "notes-week-15.html#notes-week-15-4-6-2",
   "type": "Example",
   "number": "246",
   "title": "",
   "body": "  Sketch the hyperbola given by the equation .   "
 },
 {
-  "id": "notes-week-15-3-21-1",
+  "id": "notes-week-15-4-7-1",
   "level": "2",
-  "url": "notes-week-15.html#notes-week-15-3-21-1",
+  "url": "notes-week-15.html#notes-week-15-4-7-1",
   "type": "Example",
   "number": "247",
   "title": "",
   "body": "  Sketch the hyperbola given by the equation .   "
 },
 {
-  "id": "notes-week-15-3-22-1",
+  "id": "notes-week-15-4-8-1",
   "level": "2",
-  "url": "notes-week-15.html#notes-week-15-3-22-1",
+  "url": "notes-week-15.html#notes-week-15-4-8-1",
   "type": "Example",
   "number": "248",
   "title": "",
   "body": "  For each of the following conic sections, determine the type of conic section and all of the relevant information that would help you draw the graph.                 "
+},
+{
+  "id": "notes-week-16",
+  "level": "1",
+  "url": "notes-week-16.html",
+  "type": "Section",
+  "number": "",
+  "title": "Week 16",
+  "body": " Week 16   This is an outline of the topics we covered in Week 16 of the course, from December 14 to December 18.   "
 },
 {
   "id": "wksht-graphing-equations",
