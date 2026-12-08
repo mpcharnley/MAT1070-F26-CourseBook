@@ -272,7 +272,55 @@
     
     </page>
 
-<page>
+
+
+    <page>
+        <paragraphs>
+            <title>General Conditions for Types of Conic Sections</title>
+            
+            <p component="b" workspace="4in">
+                If <m>B = 0</m>, we've seen how to get the different types of conic sections. What if <m>B \neq 0</m>? (This won't be tested here in any way, but I think it's good to know).
+            </p>
+            <p component="a">
+                If <m>B = 0</m>, we've seen how to get the different types of conic sections. What if <m>B \neq 0</m>? (This won't be tested here in any way, but I think it's good to know). Write out the formulas we already know. Then add in the <m>B</m>. It's all based on <m>B^2 - 4AC</m>, just like the quadratic formula. 
+            </p>
+        </paragraphs>
+    </page>
+
+
+</handout>
+
+<handout component="cur">
+    <title>Wednesday 12/9</title>
+    <objectives>
+        <ul>
+            <li>
+                <p>
+                    Activity on Conic Sections
+                </p>
+            </li>
+            <li>
+                <p>
+                    Review for Test 4
+                </p>
+            </li>
+        </ul>
+    </objectives>
+    <page>
+        <paragraphs>
+            <title>Review of Last Class</title>
+
+        <p component="b" workspace="4in">
+            Last class, we began our discussion of conic sections. What did we cover?
+        </p>
+        <p component="a">
+            Last class, we began our discussion of conic sections. What did we cover? Ellipses, at the origin and off center. Hyperbolas at the origin.
+        </p>
+
+        </paragraphs>
+    </page>
+
+    <page>
         <example workspace="4in">
             <statement>
                 <p>
@@ -394,19 +442,79 @@
     </page>
 
     <page>
-        <paragraphs>
-            <title>General Conditions for Types of Conic Sections</title>
-            
-            <p component="b" workspace="4in">
-                If <m>B = 0</m>, we've seen how to get the different types of conic sections. What if <m>B \neq 0</m>? (This won't be tested here in any way, but I think it's good to know).
-            </p>
-            <p component="a">
-                If <m>B = 0</m>, we've seen how to get the different types of conic sections. What if <m>B \neq 0</m>? (This won't be tested here in any way, but I think it's good to know). Write out the formulas we already know. Then add in the <m>B</m>. It's all based on <m>B^2 - 4AC</m>, just like the quadratic formula. 
-            </p>
-        </paragraphs>
+        <p>
+            Begin the worksheet on Conic Sections
+        </p>
     </page>
 
 
+    <page>
+        <paragraphs>
+            <title>Test 4 Review</title>
+            <p>
+                Test 4 is happening on Friday, December 11 in class. It covers everything we have discussed in class from November 16 to December 9. The topic coverage is:
+                <ul>
+                    <li>
+                        <p>
+                            Exponential Functions and Graphs (Section 5.2)
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Logarithmic Functions (Section 5.3)
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Properties of Logarithmic Functions (Section 5.4)
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Solving Logarithmic Equations (Section 5.5)
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Systems of Equations (Section 6.1)
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Applications of Systems of Equations (Section 6.1)
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Conic Sections: Ellipses (Section 7.2)
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Conic Sections: Hyperbolas (Section 7.3)
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Three problems from Exam 3 material, you choose 2 to complete.
+                        </p>
+                    </li>
+                </ul>
+            </p>
+            
+        </paragraphs>
+    </page>
+
+    <page>
+        <paragraphs>
+            <title>Review Problems</title>
+            
+            <p>
+                Where do we want to start with review problems?
+            </p>
+        </paragraphs>
+    </page>
+        
 </handout>
 
 
